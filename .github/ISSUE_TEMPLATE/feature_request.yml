@@ -1,0 +1,44 @@
+name: Feature request
+description: Propose a concrete improvement to the Skill or delivery system.
+title: "[Idea]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: Describe the user outcome, not only the proposed implementation.
+    validations:
+      required: true
+  - type: dropdown
+    id: audience
+    attributes:
+      label: Primary user
+      options:
+        - Codex developer
+        - AI engineer
+        - Brand designer
+        - Product team
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Include approval gates, formats and verification expectations where relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: checkboxes
+    id: boundaries
+    attributes:
+      label: Contract awareness
+      options:
+        - label: This request does not require silently modifying product code or existing icons.
+          required: true
+        - label: I understand trademark screening is not legal clearance.
+          required: true

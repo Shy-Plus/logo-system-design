@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "purpose": "GitHub repository marketing artwork generated from the locked Forge Glyph brand system.",
+  "source_masters": {
+    "symbol": {
+      "path": "master-svg/logo-system-design-symbol-production-master.svg",
+      "sha256": "325fc4d46d646df66a13268311cff0bec1ebfffd85530c979eb57d8d457c368f"
+    },
+    "wordmark": {
+      "path": "master-svg/logo-system-design-wordmark-production-master.svg",
+      "sha256": "99612fe37ce9d13c732974670e4f01983a91f01a7bef451f987f8ffb5685a4eb"
+    }
+  },
+  "registered_inputs": [
+    {
+      "path": "png-assets/symbol/color/logo-system-design-symbol-color-1024px.png",
+      "sha256": "78403443b3deb47622dc36dd575775e7d54258e6199b4408f42fd6e17c99b802"
+    },
+    {
+      "path": "png-assets/horizontal-lockup/dark-background/logo-system-design-horizontal-lockup-dark-background-2048px.png",
+      "sha256": "9564ab90137afab4e5df901b67aedcef4cdcc4d17285a8640329c0a7e7071f73"
+    },
+    {
+      "path": "guideline-atlas/02-logo-system-design-brand-identity-system.png",
+      "sha256": "fa18ce59e2667b440f0931356411d4ad29fdc7b8f6160a5e0259a5997a4bd259"
+    },
+    {
+      "path": "guideline-atlas/04-logo-system-design-brand-identity-system.png",
+      "sha256": "f4221a4d0b68ea9256b91009a58c9f1b0d583f780335edfcc8f28755e5867b07"
+    },
+    {
+      "path": "guideline-atlas/06-logo-system-design-brand-identity-system.png",
+      "sha256": "bf7e7b30482ba4441fa6569fa19eacb74fbbdb8dca48613e162f7ab7f6ac7b73"
+    },
+    {
+      "path": "guideline-atlas/09-logo-system-design-brand-identity-system.png",
+      "sha256": "21264d2948eccf0c794fd019bb28a791a117707987b7ffa57f088786c1a7c172"
+    }
+  ],
+  "brand_package_manifest_sha256": "35418e3551ce0e8cedadf5c5ec2846bf0932d73dfe67b7c0f973e90cca04216e",
+  "render_contract": {
+    "platform": "Darwin",
+    "machine": "arm64",
+    "pillow": "12.1.0",
+    "ui_font": {
+      "filename": "Avenir Next.ttc",
+      "sha256": "98dec241f3ee712a37fad61aafdb83e225ed54c3e5b6e9f0abeb24eba13743ba"
+    },
+    "mono_font": {
+      "filename": "Avenir Next.ttc",
+      "sha256": "98dec241f3ee712a37fad61aafdb83e225ed54c3e5b6e9f0abeb24eba13743ba"
+    }
+  },
+  "outputs": [
+    {
+      "path": "docs/marketing/github-social-preview.png",
+      "sha256": "65535bee4b47720cb31fbda637e22527e8cf12a2bb57801707c42121d4e94efa",
+      "bytes": 174336,
+      "dimensions": [
+        1280,
+        640
+      ]
+    },
+    {
+      "path": "docs/marketing/readme-hero.png",
+      "sha256": "6a396e4b0d0217ba8790efeae2040eb1830b3884290337083b470fc364bd7919",
+      "bytes": 461043,
+      "dimensions": [
+        2400,
+        1200
+      ]
+    },
+    {
+      "path": "docs/marketing/workflow.png",
+      "sha256": "2cd6aae997e3ecc5109d386f03b7627cdc4dc91e6caa3cb9bc0a8a72ef805609",
+      "bytes": 266625,
+      "dimensions": [
+        2400,
+        980
+      ]
+    },
+    {
+      "path": "docs/marketing/proof.png",
+      "sha256": "23d6ec3d3ba998b803092197c7444a7923e2722340731d1eda91615b3ea03b78",
+      "bytes": 296452,
+      "dimensions": [
+        2400,
+        1040
+      ]
+    },
+    {
+      "path": "docs/marketing/showcase.png",
+      "sha256": "ed13215e77a2318499b875aaec2305622153d0c917f1aa8724b443cf0180430f",
+      "bytes": 652099,
+      "dimensions": [
+        2400,
+        1560
+      ]
+    }
+  ],
+  "claim": "Artwork composed by logo-system-design from its own locked, registered assets under the recorded render contract; no production master was redrawn."
+}

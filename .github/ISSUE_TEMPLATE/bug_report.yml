@@ -1,0 +1,59 @@
+name: Bug report
+description: Report a reproducible installation, production or verification defect.
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve logo-system-design. Remove credentials, private briefs and unreleased brand assets before submitting.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Installation
+        - Interview or approval workflow
+        - SVG or PNG production
+        - PDF or ZIP packaging
+        - Replay verification
+        - Documentation
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system, Python version and renderer details.
+      placeholder: macOS 15, Python 3.12, sips available
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Commands or sanitized steps that reproduce the issue.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior and sanitized output
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Safety checks
+      options:
+        - label: I removed credentials, private paths, confidential briefs and unreleased brand assets.
+          required: true
+        - label: I searched existing issues and the latest release notes.
+          required: true
