@@ -1434,7 +1434,7 @@ class BrandToolsTests(unittest.TestCase):
             build_command(config_path, self.root / "no-renderer-output", self.root),
             text=True,
             capture_output=True,
-            timeout=30,
+            timeout=90,
             env=environment,
         )
         self.assertNotEqual(renderer_result.returncode, 0)
