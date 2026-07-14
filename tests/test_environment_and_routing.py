@@ -17,6 +17,7 @@ ASSETS = SKILL_ROOT / "assets"
 sys.path.insert(0, str(SCRIPTS))
 
 import inspect_brand_environment as environment  # noqa: E402
+import renderer_resolver as renderer  # noqa: E402
 from verify_routing_audit import validate_audit  # noqa: E402
 
 
@@ -36,6 +37,15 @@ class EnvironmentContractTests(unittest.TestCase):
             capability = environment.package_capability("example", "example", required=True, minimum="1.0")
         self.assertEqual(capability["status"], "blocked")
         self.assertIn("cannot be verified", capability["reason"])
+
+    def test_all_renderer_candidates_unavailable_block(self) -> None:
+        with (
+            patch.object(renderer.importlib.util, "find_spec", return_value=None),
+            patch.object(renderer.shutil, "which", return_value=None),
+        ):
+            capability = renderer.resolve_renderer(self.compatibility)
+        self.assertEqual(capability["status"], "blocked")
+        self.assertIn("No accepted SVG renderer", capability["reason"])
 
     def test_unknown_optional_package_version_degrades(self) -> None:
         with (

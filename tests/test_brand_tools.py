@@ -1404,7 +1404,7 @@ class BrandToolsTests(unittest.TestCase):
         self.assertNotEqual(result.returncode, 0)
         self.assertIn("unsafe path character", result.stdout)
 
-    def test_malformed_config_and_missing_renderer_fail_nonzero(self) -> None:
+    def test_malformed_config_and_empty_path_fail_nonzero(self) -> None:
         malformed = self.root / "malformed.json"
         malformed.write_text("{not-json", encoding="utf-8")
         malformed_result = subprocess.run(
@@ -1438,7 +1438,16 @@ class BrandToolsTests(unittest.TestCase):
             env=environment,
         )
         self.assertNotEqual(renderer_result.returncode, 0)
-        self.assertIn("No accepted SVG renderer", renderer_result.stdout)
+        self.assertTrue(
+            any(
+                reason in renderer_result.stdout
+                for reason in (
+                    "No accepted SVG renderer",
+                    "required executable is unavailable: pdftoppm",
+                )
+            ),
+            renderer_result.stdout,
+        )
 
     def test_extra_zip_member_is_rejected(self) -> None:
         tampered = self.root / "extra-zip-member"
