@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "brand": {
+    "id": "luma-ai",
+    "display_name": "LUMA",
+    "language": "zh-CN",
+    "tagline": "让复杂协作形成清晰秩序",
+    "positioning": "面向创意团队的智能协作与任务编排助手，以清晰、可靠和安静的控制感区别于喧闹的通用 AI 工具。"
+  },
+  "masters": {
+    "symbol": "locked-symbol.svg",
+    "wordmark": "locked-wordmark.svg"
+  },
+  "palette": {
+    "primary": ["#75C9C5", "#F26B38"],
+    "dark": "#102033",
+    "light": "#F7F3EA",
+    "ink": "#102033",
+    "accent": "#F26B38"
+  },
+  "typography": {
+    "family": "LUMA geometric outline wordmark + system CJK sans",
+    "license": "Fixture artwork created for this skill evaluation; no third-party font embedded in the wordmark SVG."
+  }
+}

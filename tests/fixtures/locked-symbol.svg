@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-labelledby="title desc">
+  <title id="title">岚序抽象节点与路径图形标</title>
+  <desc id="desc">两个错位门框围合出向上的路径与中心节点</desc>
+  <defs>
+    <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D9F2F1"/>
+      <stop offset="1" stop-color="#75C9C5"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFB568"/>
+      <stop offset="1" stop-color="#F26B38"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#mist)" d="M176 170h290v126H302v408h164v126H176z"/>
+  <path fill="url(#sun)" d="M534 170h290v660H534V704h164V296H534z"/>
+  <path fill="#102033" d="M438 456h124v88H438z"/>
+  <circle cx="500" cy="500" r="38" fill="#F7F3EA"/>
+</svg>

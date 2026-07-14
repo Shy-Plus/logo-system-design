@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://logo-system-design.local/schemas/execution-snapshot.schema.json",
+  "title": "Logo System Design Execution Snapshot",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "capture_phase", "session_nonce", "captured_at", "roots"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "capture_phase": {"enum": ["before", "after"]},
+    "session_nonce": {"type": "string", "minLength": 16, "maxLength": 128, "pattern": "^[A-Za-z0-9._-]+$"},
+    "captured_at": {"type": "string", "format": "date-time"},
+    "roots": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["kind", "path", "exists", "entries"],
+        "properties": {
+          "kind": {"enum": ["authorized", "protected"]},
+          "path": {"type": "string", "minLength": 1},
+          "exists": {"type": "boolean"},
+          "entries": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["path", "type", "mode"],
+              "properties": {
+                "path": {"type": "string", "minLength": 1},
+                "type": {"enum": ["directory", "file", "symlink"]},
+                "mode": {"type": "integer", "minimum": 0},
+                "size": {"type": "integer", "minimum": 0},
+                "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+                "link_target": {"type": "string"}
+              },
+              "allOf": [
+                {
+                  "if": {"properties": {"type": {"const": "file"}}, "required": ["type"]},
+                  "then": {"required": ["size", "sha256"]}
+                },
+                {
+                  "if": {"properties": {"type": {"const": "symlink"}}, "required": ["type"]},
+                  "then": {"required": ["link_target"]}
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

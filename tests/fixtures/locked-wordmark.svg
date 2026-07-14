@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 400" role="img" aria-labelledby="title">
+  <title id="title">LUMA geometric wordmark</title>
+  <g fill="#102033">
+    <path d="M40 40h100v250h250v90H40z"/>
+    <path fill-rule="evenodd" d="M450 40h100v230c0 40 24 60 72 60s72-20 72-60V40h100v240c0 78-57 118-172 118S450 358 450 280zm100 0h144v80H550z"/>
+    <path d="M860 380V40h92l118 188 118-188h92v340h-100V210l-110 170-110-170v170z"/>
+    <path fill-rule="evenodd" d="M1330 380l126-340h96l126 340h-104l-22-68h-96l-22 68zm151-150h47l-24-78z"/>
+  </g>
+</svg>

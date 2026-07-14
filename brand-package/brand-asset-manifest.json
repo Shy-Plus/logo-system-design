@@ -1,0 +1,4063 @@
+{
+  "assets": [
+    {
+      "background": "#F4F2EC",
+      "derivation_recipe": {
+        "algorithm": "compose-master-approval-board-v1",
+        "inputs": {
+          "background": "#F4F2EC",
+          "layout": "approval",
+          "role": "master-approval-board",
+          "size": null,
+          "variant": null
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 1080,
+      "include_in_zip": true,
+      "layout": "approval",
+      "mode": "RGB",
+      "path": "approval-evidence/logo-system-design-master-approval-board.png",
+      "role": "master-approval-board",
+      "sha256": "d6f9f8f923e1645ef5fc6097d928ce1161206e6b35d4a4f89ff907820c757c49",
+      "size": null,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": false,
+      "variant": null,
+      "width": 1920
+    },
+    {
+      "background": null,
+      "derivation_recipe": {
+        "algorithm": "serialize-approval-report-v1",
+        "inputs": {
+          "background": null,
+          "layout": "approval",
+          "role": "master-approval-report",
+          "size": null,
+          "variant": null
+        },
+        "schema_version": 1
+      },
+      "format": "json",
+      "height": null,
+      "include_in_zip": true,
+      "layout": "approval",
+      "mode": null,
+      "path": "approval-evidence/logo-system-design-master-approval-report.json",
+      "role": "master-approval-report",
+      "sha256": "9976852a2aa64f6969a10cb2037ce90d45da506e7a7d1182b9a2bebd946a13ca",
+      "size": null,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": null,
+      "variant": null,
+      "width": null
+    },
+    {
+      "background": null,
+      "derivation_recipe": {
+        "algorithm": "redact-checkpoint-chain-v1",
+        "inputs": {
+          "background": null,
+          "layout": "approval",
+          "role": "session-checkpoint-proof",
+          "size": null,
+          "variant": null
+        },
+        "schema_version": 1
+      },
+      "format": "json",
+      "height": null,
+      "include_in_zip": true,
+      "layout": "approval",
+      "mode": null,
+      "path": "approval-evidence/logo-system-design-session-checkpoint-proof.json",
+      "role": "session-checkpoint-proof",
+      "sha256": "dd4b070533b0b97606f822ce7b1ac45864d9e921aef881b1ca293743868ebca2",
+      "size": null,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": null,
+      "variant": null,
+      "width": null
+    },
+    {
+      "background": null,
+      "derivation_recipe": {
+        "algorithm": "serialize-build-report-v1",
+        "inputs": {
+          "background": null,
+          "layout": null,
+          "role": "build-report",
+          "size": null,
+          "variant": null
+        },
+        "schema_version": 1
+      },
+      "format": "json",
+      "height": null,
+      "include_in_zip": true,
+      "layout": null,
+      "mode": null,
+      "path": "build-report.json",
+      "role": "build-report",
+      "sha256": "e3dd99f0a69ae18b083706817b92679923fbe882ecd8e043f6259d033cf7e6a0",
+      "size": null,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": null,
+      "variant": null,
+      "width": null
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-guideline-atlas-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "page-1",
+          "role": "guideline-atlas",
+          "size": 1920,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 1200,
+      "include_in_zip": true,
+      "layout": "page-1",
+      "mode": "RGB",
+      "path": "guideline-atlas/01-logo-system-design-brand-identity-system.png",
+      "role": "guideline-atlas",
+      "sha256": "1d3bade01d67042a3d145bf9f825ad771c0b55faf3b8078a95db4622351f6cc3",
+      "size": 1920,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": false,
+      "variant": "color",
+      "width": 1920
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-guideline-atlas-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "page-2",
+          "role": "guideline-atlas",
+          "size": 1920,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 1200,
+      "include_in_zip": true,
+      "layout": "page-2",
+      "mode": "RGB",
+      "path": "guideline-atlas/02-logo-system-design-brand-identity-system.png",
+      "role": "guideline-atlas",
+      "sha256": "fa18ce59e2667b440f0931356411d4ad29fdc7b8f6160a5e0259a5997a4bd259",
+      "size": 1920,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": false,
+      "variant": "color",
+      "width": 1920
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-guideline-atlas-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "page-3",
+          "role": "guideline-atlas",
+          "size": 1920,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 1200,
+      "include_in_zip": true,
+      "layout": "page-3",
+      "mode": "RGB",
+      "path": "guideline-atlas/03-logo-system-design-brand-identity-system.png",
+      "role": "guideline-atlas",
+      "sha256": "95fc151332317a325efb6bbc8d10dfe32d443b4f1d6912bd5b7cd5020c35232a",
+      "size": 1920,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": false,
+      "variant": "color",
+      "width": 1920
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-guideline-atlas-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "page-4",
+          "role": "guideline-atlas",
+          "size": 1920,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 1200,
+      "include_in_zip": true,
+      "layout": "page-4",
+      "mode": "RGB",
+      "path": "guideline-atlas/04-logo-system-design-brand-identity-system.png",
+      "role": "guideline-atlas",
+      "sha256": "f4221a4d0b68ea9256b91009a58c9f1b0d583f780335edfcc8f28755e5867b07",
+      "size": 1920,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": false,
+      "variant": "color",
+      "width": 1920
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-guideline-atlas-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "page-5",
+          "role": "guideline-atlas",
+          "size": 1920,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 1200,
+      "include_in_zip": true,
+      "layout": "page-5",
+      "mode": "RGB",
+      "path": "guideline-atlas/05-logo-system-design-brand-identity-system.png",
+      "role": "guideline-atlas",
+      "sha256": "cdb868b22ba758c3fb108e83c964301b1e293ad85ebe0b9c53bfa1722b2f553a",
+      "size": 1920,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": false,
+      "variant": "color",
+      "width": 1920
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-guideline-atlas-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "page-6",
+          "role": "guideline-atlas",
+          "size": 1920,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 1200,
+      "include_in_zip": true,
+      "layout": "page-6",
+      "mode": "RGB",
+      "path": "guideline-atlas/06-logo-system-design-brand-identity-system.png",
+      "role": "guideline-atlas",
+      "sha256": "bf7e7b30482ba4441fa6569fa19eacb74fbbdb8dca48613e162f7ab7f6ac7b73",
+      "size": 1920,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": false,
+      "variant": "color",
+      "width": 1920
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-guideline-atlas-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "page-7",
+          "role": "guideline-atlas",
+          "size": 1920,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 1200,
+      "include_in_zip": true,
+      "layout": "page-7",
+      "mode": "RGB",
+      "path": "guideline-atlas/07-logo-system-design-brand-identity-system.png",
+      "role": "guideline-atlas",
+      "sha256": "059d930bd4d62ff725d945039af8631a945e8c44cb4838a842102cf6fce4524f",
+      "size": 1920,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": false,
+      "variant": "color",
+      "width": 1920
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-guideline-atlas-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "page-8",
+          "role": "guideline-atlas",
+          "size": 1920,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 1200,
+      "include_in_zip": true,
+      "layout": "page-8",
+      "mode": "RGB",
+      "path": "guideline-atlas/08-logo-system-design-brand-identity-system.png",
+      "role": "guideline-atlas",
+      "sha256": "a248fb306e2cb5de49c8e14769f232aa1df0a10b50055bdac43ddcdb26e8c3b0",
+      "size": 1920,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": false,
+      "variant": "color",
+      "width": 1920
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-guideline-atlas-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "page-9",
+          "role": "guideline-atlas",
+          "size": 1920,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 1200,
+      "include_in_zip": true,
+      "layout": "page-9",
+      "mode": "RGB",
+      "path": "guideline-atlas/09-logo-system-design-brand-identity-system.png",
+      "role": "guideline-atlas",
+      "sha256": "21264d2948eccf0c794fd019bb28a791a117707987b7ffa57f088786c1a7c172",
+      "size": 1920,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": false,
+      "variant": "color",
+      "width": 1920
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-atlas-overview-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "contact-sheet",
+          "role": "atlas-overview",
+          "size": 1920,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 1280,
+      "include_in_zip": true,
+      "layout": "contact-sheet",
+      "mode": "RGB",
+      "path": "logo-system-design-brand-atlas-overview.png",
+      "role": "atlas-overview",
+      "sha256": "db8450cbb5fb4eadc60cb5e682a28085484fe52a82703ca9dabc177e7d100a50",
+      "size": 1920,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": false,
+      "variant": "color",
+      "width": 1920
+    },
+    {
+      "background": null,
+      "derivation_recipe": {
+        "algorithm": "embed-atlas-pages-pdf-v1",
+        "inputs": {
+          "background": null,
+          "layout": "9-pages",
+          "role": "brand-guidelines-pdf",
+          "size": null,
+          "variant": null
+        },
+        "schema_version": 1
+      },
+      "format": "pdf",
+      "height": null,
+      "include_in_zip": true,
+      "layout": "9-pages",
+      "mode": null,
+      "path": "logo-system-design-brand-guidelines.pdf",
+      "role": "brand-guidelines-pdf",
+      "sha256": "c5daf6c7fbe2edaeb522989333e55bdf845a04958e647aa698df78c35bd93104",
+      "size": null,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": null,
+      "variant": null,
+      "width": null
+    },
+    {
+      "background": null,
+      "derivation_recipe": {
+        "algorithm": "render-integration-guide-v1",
+        "inputs": {
+          "background": null,
+          "layout": null,
+          "role": "integration-guide",
+          "size": null,
+          "variant": null
+        },
+        "schema_version": 1
+      },
+      "format": "md",
+      "height": null,
+      "include_in_zip": true,
+      "layout": null,
+      "mode": null,
+      "path": "logo-system-design-brand-integration-guide.md",
+      "role": "integration-guide",
+      "sha256": "baa043a345e32e0dea788f18d5a045685acf46756e8641456da9731447774162",
+      "size": null,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": null,
+      "variant": null,
+      "width": null
+    },
+    {
+      "background": null,
+      "derivation_recipe": {
+        "algorithm": "copy-source-master-v1",
+        "inputs": {
+          "background": null,
+          "layout": "symbol",
+          "role": "source-master",
+          "size": null,
+          "variant": null
+        },
+        "schema_version": 1
+      },
+      "format": "svg",
+      "height": null,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": null,
+      "path": "master-svg/logo-system-design-symbol-production-master.svg",
+      "role": "source-master",
+      "sha256": "325fc4d46d646df66a13268311cff0bec1ebfffd85530c979eb57d8d457c368f",
+      "size": null,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": null,
+      "variant": null,
+      "width": null
+    },
+    {
+      "background": null,
+      "derivation_recipe": {
+        "algorithm": "copy-source-master-v1",
+        "inputs": {
+          "background": null,
+          "layout": "wordmark",
+          "role": "source-master",
+          "size": null,
+          "variant": null
+        },
+        "schema_version": 1
+      },
+      "format": "svg",
+      "height": null,
+      "include_in_zip": true,
+      "layout": "wordmark",
+      "mode": null,
+      "path": "master-svg/logo-system-design-wordmark-production-master.svg",
+      "role": "source-master",
+      "sha256": "99612fe37ce9d13c732974670e4f01983a91f01a7bef451f987f8ffb5685a4eb",
+      "size": null,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": null,
+      "variant": null,
+      "width": null
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-app-icon-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "circle",
+          "role": "app-icon",
+          "size": 1024,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 1024,
+      "include_in_zip": true,
+      "layout": "circle",
+      "mode": "RGBA",
+      "path": "png-assets/app-icons/circle/logo-system-design-circle-1024px.png",
+      "role": "app-icon",
+      "sha256": "7867cbed2fbe78eddf629563411ae3c017be28028ddb01b7a4be4abcfe4b36d4",
+      "size": 1024,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "color",
+      "width": 1024
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-app-icon-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "circle",
+          "role": "app-icon",
+          "size": 128,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 128,
+      "include_in_zip": true,
+      "layout": "circle",
+      "mode": "RGBA",
+      "path": "png-assets/app-icons/circle/logo-system-design-circle-128px.png",
+      "role": "app-icon",
+      "sha256": "0c529c663c5a234ea132343352740ee05619af01bb9bc90d3731cc3ef43c5c9c",
+      "size": 128,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "color",
+      "width": 128
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-app-icon-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "circle",
+          "role": "app-icon",
+          "size": 16,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 16,
+      "include_in_zip": true,
+      "layout": "circle",
+      "mode": "RGBA",
+      "path": "png-assets/app-icons/circle/logo-system-design-circle-16px.png",
+      "role": "app-icon",
+      "sha256": "3cc8c0d17cc1f719928da20d842469175e47165a52aabebeac0e5dbf2cd0af21",
+      "size": 16,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "color",
+      "width": 16
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-app-icon-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "circle",
+          "role": "app-icon",
+          "size": 24,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 24,
+      "include_in_zip": true,
+      "layout": "circle",
+      "mode": "RGBA",
+      "path": "png-assets/app-icons/circle/logo-system-design-circle-24px.png",
+      "role": "app-icon",
+      "sha256": "566952bdb7933705e581453e3bb3ab986947fa6ec89b60610fa1d82dbe48ee49",
+      "size": 24,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "color",
+      "width": 24
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-app-icon-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "circle",
+          "role": "app-icon",
+          "size": 256,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 256,
+      "include_in_zip": true,
+      "layout": "circle",
+      "mode": "RGBA",
+      "path": "png-assets/app-icons/circle/logo-system-design-circle-256px.png",
+      "role": "app-icon",
+      "sha256": "01c4c7bd55c9cfdb6d7c1e9c099cc078a19a16505d05b091fbfc41dbcf39462d",
+      "size": 256,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "color",
+      "width": 256
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-app-icon-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "circle",
+          "role": "app-icon",
+          "size": 32,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 32,
+      "include_in_zip": true,
+      "layout": "circle",
+      "mode": "RGBA",
+      "path": "png-assets/app-icons/circle/logo-system-design-circle-32px.png",
+      "role": "app-icon",
+      "sha256": "de2ad282bbb61e9e77edb49738da5f85a40925f9f75b68ddea35c62fb3e21270",
+      "size": 32,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "color",
+      "width": 32
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-app-icon-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "circle",
+          "role": "app-icon",
+          "size": 48,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 48,
+      "include_in_zip": true,
+      "layout": "circle",
+      "mode": "RGBA",
+      "path": "png-assets/app-icons/circle/logo-system-design-circle-48px.png",
+      "role": "app-icon",
+      "sha256": "cee3eb2d283c59485e45cad11f50e4ff2c2c3a0a709c620ef9ce2015d8c3d906",
+      "size": 48,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "color",
+      "width": 48
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-app-icon-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "circle",
+          "role": "app-icon",
+          "size": 512,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 512,
+      "include_in_zip": true,
+      "layout": "circle",
+      "mode": "RGBA",
+      "path": "png-assets/app-icons/circle/logo-system-design-circle-512px.png",
+      "role": "app-icon",
+      "sha256": "ad5d91b419ecaae8bb6e1c65b89242c3dac605ee7ed830d48a2308974a3886be",
+      "size": 512,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "color",
+      "width": 512
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-app-icon-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "circle",
+          "role": "app-icon",
+          "size": 64,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 64,
+      "include_in_zip": true,
+      "layout": "circle",
+      "mode": "RGBA",
+      "path": "png-assets/app-icons/circle/logo-system-design-circle-64px.png",
+      "role": "app-icon",
+      "sha256": "76e86ea2eb30d366ba90e9800d7a354690e3b406f707053339f84bc446f6c9b5",
+      "size": 64,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "color",
+      "width": 64
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-app-icon-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "rounded",
+          "role": "app-icon",
+          "size": 1024,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 1024,
+      "include_in_zip": true,
+      "layout": "rounded",
+      "mode": "RGBA",
+      "path": "png-assets/app-icons/rounded/logo-system-design-rounded-1024px.png",
+      "role": "app-icon",
+      "sha256": "d03e6dd38fbfc0cbc4dc36940e0ac0acaf274098cac28ced5088b2ab302e8233",
+      "size": 1024,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "color",
+      "width": 1024
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-app-icon-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "rounded",
+          "role": "app-icon",
+          "size": 128,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 128,
+      "include_in_zip": true,
+      "layout": "rounded",
+      "mode": "RGBA",
+      "path": "png-assets/app-icons/rounded/logo-system-design-rounded-128px.png",
+      "role": "app-icon",
+      "sha256": "b2dd5315a1354e3ab09c5fd7a32b036cdccf2d4168a454c28ac6ad371dc7e328",
+      "size": 128,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "color",
+      "width": 128
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-app-icon-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "rounded",
+          "role": "app-icon",
+          "size": 16,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 16,
+      "include_in_zip": true,
+      "layout": "rounded",
+      "mode": "RGBA",
+      "path": "png-assets/app-icons/rounded/logo-system-design-rounded-16px.png",
+      "role": "app-icon",
+      "sha256": "4a8b8c4efdf42ce41bd1743fb46c4db2432ce91ca75d426bb2b95ff3371d8d1d",
+      "size": 16,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "color",
+      "width": 16
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-app-icon-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "rounded",
+          "role": "app-icon",
+          "size": 24,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 24,
+      "include_in_zip": true,
+      "layout": "rounded",
+      "mode": "RGBA",
+      "path": "png-assets/app-icons/rounded/logo-system-design-rounded-24px.png",
+      "role": "app-icon",
+      "sha256": "7dad66f21a35942cf30401022b5f4467d3d977cd7c5b7089faa8e1a744683697",
+      "size": 24,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "color",
+      "width": 24
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-app-icon-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "rounded",
+          "role": "app-icon",
+          "size": 256,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 256,
+      "include_in_zip": true,
+      "layout": "rounded",
+      "mode": "RGBA",
+      "path": "png-assets/app-icons/rounded/logo-system-design-rounded-256px.png",
+      "role": "app-icon",
+      "sha256": "59f65b932abc8982f7124c3357fc7007e4699c3097928870a3e5ee3c8a791526",
+      "size": 256,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "color",
+      "width": 256
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-app-icon-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "rounded",
+          "role": "app-icon",
+          "size": 32,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 32,
+      "include_in_zip": true,
+      "layout": "rounded",
+      "mode": "RGBA",
+      "path": "png-assets/app-icons/rounded/logo-system-design-rounded-32px.png",
+      "role": "app-icon",
+      "sha256": "d899c418962feebdd77d5ade3503456c80c678fe0cd95f90aa05817c8a10f6ae",
+      "size": 32,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "color",
+      "width": 32
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-app-icon-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "rounded",
+          "role": "app-icon",
+          "size": 48,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 48,
+      "include_in_zip": true,
+      "layout": "rounded",
+      "mode": "RGBA",
+      "path": "png-assets/app-icons/rounded/logo-system-design-rounded-48px.png",
+      "role": "app-icon",
+      "sha256": "720e99bf52131739d8ed6b8e2632e6fd587a5fdb6d10afa5eb7a7a48de4b85a8",
+      "size": 48,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "color",
+      "width": 48
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-app-icon-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "rounded",
+          "role": "app-icon",
+          "size": 512,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 512,
+      "include_in_zip": true,
+      "layout": "rounded",
+      "mode": "RGBA",
+      "path": "png-assets/app-icons/rounded/logo-system-design-rounded-512px.png",
+      "role": "app-icon",
+      "sha256": "bcf05021651ae1d476567da09f16c7f64623385ccf1dcf54ef750cf6001b6848",
+      "size": 512,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "color",
+      "width": 512
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-app-icon-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "rounded",
+          "role": "app-icon",
+          "size": 64,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 64,
+      "include_in_zip": true,
+      "layout": "rounded",
+      "mode": "RGBA",
+      "path": "png-assets/app-icons/rounded/logo-system-design-rounded-64px.png",
+      "role": "app-icon",
+      "sha256": "f555046ff2eb12192fa9b07ab194504c26458f9da9ba80aa88819455666af136",
+      "size": 64,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "color",
+      "width": 64
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-app-icon-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "square",
+          "role": "app-icon",
+          "size": 1024,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 1024,
+      "include_in_zip": true,
+      "layout": "square",
+      "mode": "RGBA",
+      "path": "png-assets/app-icons/square/logo-system-design-square-1024px.png",
+      "role": "app-icon",
+      "sha256": "57dffd5d60c833a1d8941b9ea7cbbf7367499d09c582e12811738cd2b34eff15",
+      "size": 1024,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": false,
+      "variant": "color",
+      "width": 1024
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-app-icon-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "square",
+          "role": "app-icon",
+          "size": 128,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 128,
+      "include_in_zip": true,
+      "layout": "square",
+      "mode": "RGBA",
+      "path": "png-assets/app-icons/square/logo-system-design-square-128px.png",
+      "role": "app-icon",
+      "sha256": "2bfc06cd4279f87ab214a74051478785a2e06652a2db7566b13a66ef60e87f14",
+      "size": 128,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": false,
+      "variant": "color",
+      "width": 128
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-app-icon-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "square",
+          "role": "app-icon",
+          "size": 16,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 16,
+      "include_in_zip": true,
+      "layout": "square",
+      "mode": "RGBA",
+      "path": "png-assets/app-icons/square/logo-system-design-square-16px.png",
+      "role": "app-icon",
+      "sha256": "8d069c12907ecfa2a60a9df16c4e7a50a25d020071db4045cddfb9324146b727",
+      "size": 16,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": false,
+      "variant": "color",
+      "width": 16
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-app-icon-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "square",
+          "role": "app-icon",
+          "size": 24,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 24,
+      "include_in_zip": true,
+      "layout": "square",
+      "mode": "RGBA",
+      "path": "png-assets/app-icons/square/logo-system-design-square-24px.png",
+      "role": "app-icon",
+      "sha256": "43b3e1f3be4910244d92fc1dbbbee5090706e79ee65c97bccfbb55b7f2e95ef2",
+      "size": 24,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": false,
+      "variant": "color",
+      "width": 24
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-app-icon-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "square",
+          "role": "app-icon",
+          "size": 256,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 256,
+      "include_in_zip": true,
+      "layout": "square",
+      "mode": "RGBA",
+      "path": "png-assets/app-icons/square/logo-system-design-square-256px.png",
+      "role": "app-icon",
+      "sha256": "8f418466f21f239bbe7973fe38cd40a0c05921bc431d1f7b72fed1f1a3ac7347",
+      "size": 256,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": false,
+      "variant": "color",
+      "width": 256
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-app-icon-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "square",
+          "role": "app-icon",
+          "size": 32,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 32,
+      "include_in_zip": true,
+      "layout": "square",
+      "mode": "RGBA",
+      "path": "png-assets/app-icons/square/logo-system-design-square-32px.png",
+      "role": "app-icon",
+      "sha256": "d308069a022004a9c94a5b334a2b94182eac477ff373701c97896e071b3330e3",
+      "size": 32,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": false,
+      "variant": "color",
+      "width": 32
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-app-icon-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "square",
+          "role": "app-icon",
+          "size": 48,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 48,
+      "include_in_zip": true,
+      "layout": "square",
+      "mode": "RGBA",
+      "path": "png-assets/app-icons/square/logo-system-design-square-48px.png",
+      "role": "app-icon",
+      "sha256": "7cf9f78f57afb3c3690fd1756df76cf10129acdc42b2ea2e32311f48ac7038c1",
+      "size": 48,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": false,
+      "variant": "color",
+      "width": 48
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-app-icon-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "square",
+          "role": "app-icon",
+          "size": 512,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 512,
+      "include_in_zip": true,
+      "layout": "square",
+      "mode": "RGBA",
+      "path": "png-assets/app-icons/square/logo-system-design-square-512px.png",
+      "role": "app-icon",
+      "sha256": "77e35a928c144dc254a6d969cc850b650169fabd15746371568d2023c90a9fd5",
+      "size": 512,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": false,
+      "variant": "color",
+      "width": 512
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-app-icon-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "square",
+          "role": "app-icon",
+          "size": 64,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 64,
+      "include_in_zip": true,
+      "layout": "square",
+      "mode": "RGBA",
+      "path": "png-assets/app-icons/square/logo-system-design-square-64px.png",
+      "role": "app-icon",
+      "sha256": "e9b1246e3fd2376b6c2db323e82839a13d36668d6536c2f3bc23851249506328",
+      "size": 64,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": false,
+      "variant": "color",
+      "width": 64
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "horizontal",
+          "role": "lockup-png",
+          "size": 1024,
+          "variant": "black"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 169,
+      "include_in_zip": true,
+      "layout": "horizontal",
+      "mode": "RGBA",
+      "path": "png-assets/horizontal-lockup/black/logo-system-design-horizontal-lockup-black-1024px.png",
+      "role": "lockup-png",
+      "sha256": "284d979366069712bfbcc4608e223fe5fb8ec64363f820613e2f1284b937cd4c",
+      "size": 1024,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "black",
+      "width": 1024
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "horizontal",
+          "role": "lockup-png",
+          "size": 2048,
+          "variant": "black"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 337,
+      "include_in_zip": true,
+      "layout": "horizontal",
+      "mode": "RGBA",
+      "path": "png-assets/horizontal-lockup/black/logo-system-design-horizontal-lockup-black-2048px.png",
+      "role": "lockup-png",
+      "sha256": "3b8b62f03abe6d360253f877f3786e256cbf54d147b4f7503fbbddbc2b119a67",
+      "size": 2048,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "black",
+      "width": 2048
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "horizontal",
+          "role": "lockup-png",
+          "size": 512,
+          "variant": "black"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 84,
+      "include_in_zip": true,
+      "layout": "horizontal",
+      "mode": "RGBA",
+      "path": "png-assets/horizontal-lockup/black/logo-system-design-horizontal-lockup-black-512px.png",
+      "role": "lockup-png",
+      "sha256": "a47a01fe6608fefb56a812ca5aaf87c62dac4fb9ef43ab2306881bfe1440d966",
+      "size": 512,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "black",
+      "width": 512
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "horizontal",
+          "role": "lockup-png",
+          "size": 1024,
+          "variant": "dark-background"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 169,
+      "include_in_zip": true,
+      "layout": "horizontal",
+      "mode": "RGBA",
+      "path": "png-assets/horizontal-lockup/dark-background/logo-system-design-horizontal-lockup-dark-background-1024px.png",
+      "role": "lockup-png",
+      "sha256": "52d51b8570b419380a21646206e70e96206f1daab45ef71a6c1d75969f9eb2f1",
+      "size": 1024,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": false,
+      "variant": "dark-background",
+      "width": 1024
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "horizontal",
+          "role": "lockup-png",
+          "size": 2048,
+          "variant": "dark-background"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 337,
+      "include_in_zip": true,
+      "layout": "horizontal",
+      "mode": "RGBA",
+      "path": "png-assets/horizontal-lockup/dark-background/logo-system-design-horizontal-lockup-dark-background-2048px.png",
+      "role": "lockup-png",
+      "sha256": "9564ab90137afab4e5df901b67aedcef4cdcc4d17285a8640329c0a7e7071f73",
+      "size": 2048,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": false,
+      "variant": "dark-background",
+      "width": 2048
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "horizontal",
+          "role": "lockup-png",
+          "size": 512,
+          "variant": "dark-background"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 84,
+      "include_in_zip": true,
+      "layout": "horizontal",
+      "mode": "RGBA",
+      "path": "png-assets/horizontal-lockup/dark-background/logo-system-design-horizontal-lockup-dark-background-512px.png",
+      "role": "lockup-png",
+      "sha256": "f6d365ca5d6a91cc566ac3309e8f5ee133eff8085e06e7fdb45b866054fd39c9",
+      "size": 512,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": false,
+      "variant": "dark-background",
+      "width": 512
+    },
+    {
+      "background": "#F8F4FF",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "#F8F4FF",
+          "layout": "horizontal",
+          "role": "lockup-png",
+          "size": 1024,
+          "variant": "light-background"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 169,
+      "include_in_zip": true,
+      "layout": "horizontal",
+      "mode": "RGBA",
+      "path": "png-assets/horizontal-lockup/light-background/logo-system-design-horizontal-lockup-light-background-1024px.png",
+      "role": "lockup-png",
+      "sha256": "0d210b05521f1e75f2aa57e5483a06abd9c7c54b15d175be3ac8a4c5ce4cd714",
+      "size": 1024,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": false,
+      "variant": "light-background",
+      "width": 1024
+    },
+    {
+      "background": "#F8F4FF",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "#F8F4FF",
+          "layout": "horizontal",
+          "role": "lockup-png",
+          "size": 2048,
+          "variant": "light-background"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 337,
+      "include_in_zip": true,
+      "layout": "horizontal",
+      "mode": "RGBA",
+      "path": "png-assets/horizontal-lockup/light-background/logo-system-design-horizontal-lockup-light-background-2048px.png",
+      "role": "lockup-png",
+      "sha256": "4526b1163719cbe61104a45b04576b0f9dc7b707a3bc586a0584c54d681fbbea",
+      "size": 2048,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": false,
+      "variant": "light-background",
+      "width": 2048
+    },
+    {
+      "background": "#F8F4FF",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "#F8F4FF",
+          "layout": "horizontal",
+          "role": "lockup-png",
+          "size": 512,
+          "variant": "light-background"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 84,
+      "include_in_zip": true,
+      "layout": "horizontal",
+      "mode": "RGBA",
+      "path": "png-assets/horizontal-lockup/light-background/logo-system-design-horizontal-lockup-light-background-512px.png",
+      "role": "lockup-png",
+      "sha256": "635d784472af072eb51020ebbdfb3ce3436e71455445af601cfe8e39d082f8d5",
+      "size": 512,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": false,
+      "variant": "light-background",
+      "width": 512
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "horizontal",
+          "role": "lockup-png",
+          "size": 1024,
+          "variant": "transparent-dark"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 169,
+      "include_in_zip": true,
+      "layout": "horizontal",
+      "mode": "RGBA",
+      "path": "png-assets/horizontal-lockup/transparent-dark/logo-system-design-horizontal-lockup-transparent-dark-1024px.png",
+      "role": "lockup-png",
+      "sha256": "f095d8b2a54d0a1043ff943caeb42a7f11455663cdecfc1d958182babe2c5fca",
+      "size": 1024,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "transparent-dark",
+      "width": 1024
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "horizontal",
+          "role": "lockup-png",
+          "size": 2048,
+          "variant": "transparent-dark"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 337,
+      "include_in_zip": true,
+      "layout": "horizontal",
+      "mode": "RGBA",
+      "path": "png-assets/horizontal-lockup/transparent-dark/logo-system-design-horizontal-lockup-transparent-dark-2048px.png",
+      "role": "lockup-png",
+      "sha256": "24a7237e37ff64a0bc3bc00f40046dc83e41c48b23ed54bd2985763608fdc2b8",
+      "size": 2048,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "transparent-dark",
+      "width": 2048
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "horizontal",
+          "role": "lockup-png",
+          "size": 512,
+          "variant": "transparent-dark"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 84,
+      "include_in_zip": true,
+      "layout": "horizontal",
+      "mode": "RGBA",
+      "path": "png-assets/horizontal-lockup/transparent-dark/logo-system-design-horizontal-lockup-transparent-dark-512px.png",
+      "role": "lockup-png",
+      "sha256": "f8af2e82518fead4383977f7a062373049ef19147a2e68ce806df3e31f3e9839",
+      "size": 512,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "transparent-dark",
+      "width": 512
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "horizontal",
+          "role": "lockup-png",
+          "size": 1024,
+          "variant": "transparent-light"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 169,
+      "include_in_zip": true,
+      "layout": "horizontal",
+      "mode": "RGBA",
+      "path": "png-assets/horizontal-lockup/transparent-light/logo-system-design-horizontal-lockup-transparent-light-1024px.png",
+      "role": "lockup-png",
+      "sha256": "bdacd9d02b7f5bba0de3a0990a66557633e3ac2093bad8ec58438e3df7c5b09f",
+      "size": 1024,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "transparent-light",
+      "width": 1024
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "horizontal",
+          "role": "lockup-png",
+          "size": 2048,
+          "variant": "transparent-light"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 337,
+      "include_in_zip": true,
+      "layout": "horizontal",
+      "mode": "RGBA",
+      "path": "png-assets/horizontal-lockup/transparent-light/logo-system-design-horizontal-lockup-transparent-light-2048px.png",
+      "role": "lockup-png",
+      "sha256": "cdd1ad605521c326f22cc11681cc5ac561a49ef833ce0b5ecc66c5e418a2b61b",
+      "size": 2048,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "transparent-light",
+      "width": 2048
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "horizontal",
+          "role": "lockup-png",
+          "size": 512,
+          "variant": "transparent-light"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 84,
+      "include_in_zip": true,
+      "layout": "horizontal",
+      "mode": "RGBA",
+      "path": "png-assets/horizontal-lockup/transparent-light/logo-system-design-horizontal-lockup-transparent-light-512px.png",
+      "role": "lockup-png",
+      "sha256": "5d0942e2ea5f42c23aa09fa0911d64d38e811e971935081e053892bed2790f3f",
+      "size": 512,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "transparent-light",
+      "width": 512
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "horizontal",
+          "role": "lockup-png",
+          "size": 1024,
+          "variant": "white"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 169,
+      "include_in_zip": true,
+      "layout": "horizontal",
+      "mode": "RGBA",
+      "path": "png-assets/horizontal-lockup/white/logo-system-design-horizontal-lockup-white-1024px.png",
+      "role": "lockup-png",
+      "sha256": "bdacd9d02b7f5bba0de3a0990a66557633e3ac2093bad8ec58438e3df7c5b09f",
+      "size": 1024,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "white",
+      "width": 1024
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "horizontal",
+          "role": "lockup-png",
+          "size": 2048,
+          "variant": "white"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 337,
+      "include_in_zip": true,
+      "layout": "horizontal",
+      "mode": "RGBA",
+      "path": "png-assets/horizontal-lockup/white/logo-system-design-horizontal-lockup-white-2048px.png",
+      "role": "lockup-png",
+      "sha256": "cdd1ad605521c326f22cc11681cc5ac561a49ef833ce0b5ecc66c5e418a2b61b",
+      "size": 2048,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "white",
+      "width": 2048
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "horizontal",
+          "role": "lockup-png",
+          "size": 512,
+          "variant": "white"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 84,
+      "include_in_zip": true,
+      "layout": "horizontal",
+      "mode": "RGBA",
+      "path": "png-assets/horizontal-lockup/white/logo-system-design-horizontal-lockup-white-512px.png",
+      "role": "lockup-png",
+      "sha256": "5d0942e2ea5f42c23aa09fa0911d64d38e811e971935081e053892bed2790f3f",
+      "size": 512,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "white",
+      "width": 512
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "compose-social-avatar-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "circle",
+          "role": "social-avatar",
+          "size": 1024,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 1024,
+      "include_in_zip": true,
+      "layout": "circle",
+      "mode": "RGBA",
+      "path": "png-assets/social-media/logo-system-design-social-avatar-1024px.png",
+      "role": "social-avatar",
+      "sha256": "138533e6b1ab36723c7377e2c9818639b88f9fcb3c2ac8db5daeb1e6dd72a5d2",
+      "size": 1024,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "color",
+      "width": 1024
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-symbol-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "symbol-png",
+          "size": 1024,
+          "variant": "black"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 1024,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/symbol/black/logo-system-design-symbol-black-1024px.png",
+      "role": "symbol-png",
+      "sha256": "c5c7d5f7cfc0cc485f9787db13c3783e7706c660cc9bce51dadc40e83c9bb80d",
+      "size": 1024,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "black",
+      "width": 1024
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-symbol-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "symbol-png",
+          "size": 128,
+          "variant": "black"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 128,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/symbol/black/logo-system-design-symbol-black-128px.png",
+      "role": "symbol-png",
+      "sha256": "1019073f683d60873edfa345267a7114d15e0c0cad2d3626dcbe9af1c8d8d1df",
+      "size": 128,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "black",
+      "width": 128
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-symbol-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "symbol-png",
+          "size": 16,
+          "variant": "black"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 16,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/symbol/black/logo-system-design-symbol-black-16px.png",
+      "role": "symbol-png",
+      "sha256": "1397657d8f3c9b5ff38a47e31fa7cd7590609f8574c0cd025b57924fc9f0f045",
+      "size": 16,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "black",
+      "width": 16
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-symbol-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "symbol-png",
+          "size": 20,
+          "variant": "black"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 20,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/symbol/black/logo-system-design-symbol-black-20px.png",
+      "role": "symbol-png",
+      "sha256": "5a0e0734606801ef838258c9830579af976b19e29f00b6945486a06eedae7d53",
+      "size": 20,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "black",
+      "width": 20
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-symbol-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "symbol-png",
+          "size": 24,
+          "variant": "black"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 24,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/symbol/black/logo-system-design-symbol-black-24px.png",
+      "role": "symbol-png",
+      "sha256": "b38d2e3b22735df367ee05c4462a6ad944c1918d215ecc7530a2a09947ea2078",
+      "size": 24,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "black",
+      "width": 24
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-symbol-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "symbol-png",
+          "size": 256,
+          "variant": "black"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 256,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/symbol/black/logo-system-design-symbol-black-256px.png",
+      "role": "symbol-png",
+      "sha256": "fa125720f02210007ad8109f33615794f6ff14af80088ae95b957fd156d36a6f",
+      "size": 256,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "black",
+      "width": 256
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-symbol-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "symbol-png",
+          "size": 32,
+          "variant": "black"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 32,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/symbol/black/logo-system-design-symbol-black-32px.png",
+      "role": "symbol-png",
+      "sha256": "519da223e98e5c9104a307a714e94165a8b7d54f593863c998e63f902b7811c4",
+      "size": 32,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "black",
+      "width": 32
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-symbol-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "symbol-png",
+          "size": 48,
+          "variant": "black"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 48,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/symbol/black/logo-system-design-symbol-black-48px.png",
+      "role": "symbol-png",
+      "sha256": "2ae9645ffa45e34e01003595889e21e0927fe9d5ebb4b8ce5184ca66f149f6cd",
+      "size": 48,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "black",
+      "width": 48
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-symbol-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "symbol-png",
+          "size": 512,
+          "variant": "black"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 512,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/symbol/black/logo-system-design-symbol-black-512px.png",
+      "role": "symbol-png",
+      "sha256": "014e9cb994e56e538b672f90aa9fc3294db7ac812ab5eeb6c1692543c5bca229",
+      "size": 512,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "black",
+      "width": 512
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-symbol-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "symbol-png",
+          "size": 64,
+          "variant": "black"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 64,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/symbol/black/logo-system-design-symbol-black-64px.png",
+      "role": "symbol-png",
+      "sha256": "7661e7364254b930a4023e330af48974614ca3324d0f385ead87c7550416d927",
+      "size": 64,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "black",
+      "width": 64
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-symbol-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "symbol-png",
+          "size": 96,
+          "variant": "black"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 96,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/symbol/black/logo-system-design-symbol-black-96px.png",
+      "role": "symbol-png",
+      "sha256": "bd790562c55006a7e20e5a4d0d1f9a60d6a3fb1eeacfd4dcd90866db48debeb8",
+      "size": 96,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "black",
+      "width": 96
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-symbol-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "symbol-png",
+          "size": 1024,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 1024,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/symbol/color/logo-system-design-symbol-color-1024px.png",
+      "role": "symbol-png",
+      "sha256": "78403443b3deb47622dc36dd575775e7d54258e6199b4408f42fd6e17c99b802",
+      "size": 1024,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "color",
+      "width": 1024
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-symbol-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "symbol-png",
+          "size": 128,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 128,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/symbol/color/logo-system-design-symbol-color-128px.png",
+      "role": "symbol-png",
+      "sha256": "10ef5d1729c67bebf5297d60d9b7ea633bd5a3450545a9fbf3349c9738a5d229",
+      "size": 128,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "color",
+      "width": 128
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-symbol-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "symbol-png",
+          "size": 16,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 16,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/symbol/color/logo-system-design-symbol-color-16px.png",
+      "role": "symbol-png",
+      "sha256": "e5d1a017388c4fa748b4ed890d023d88a448c7a7146f3363e180dbe2cf662456",
+      "size": 16,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "color",
+      "width": 16
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-symbol-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "symbol-png",
+          "size": 20,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 20,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/symbol/color/logo-system-design-symbol-color-20px.png",
+      "role": "symbol-png",
+      "sha256": "0003148a6da6f1223cb12a6f08927c612927412c63798e59cd71e1042d9432b6",
+      "size": 20,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "color",
+      "width": 20
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-symbol-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "symbol-png",
+          "size": 24,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 24,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/symbol/color/logo-system-design-symbol-color-24px.png",
+      "role": "symbol-png",
+      "sha256": "0eb02871af03eac361e703f3d6142ad64628f9871271cd8d63162f7ceabff1ad",
+      "size": 24,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "color",
+      "width": 24
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-symbol-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "symbol-png",
+          "size": 256,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 256,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/symbol/color/logo-system-design-symbol-color-256px.png",
+      "role": "symbol-png",
+      "sha256": "28bbc671cc7197a7db47e39cf1a5bf81ca0f7d6d4a3b6723fc36a794d52d5ae3",
+      "size": 256,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "color",
+      "width": 256
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-symbol-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "symbol-png",
+          "size": 32,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 32,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/symbol/color/logo-system-design-symbol-color-32px.png",
+      "role": "symbol-png",
+      "sha256": "44c3b35f684129421e189a11bf068611745f455cbe9a12538496ac41c7ccd937",
+      "size": 32,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "color",
+      "width": 32
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-symbol-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "symbol-png",
+          "size": 48,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 48,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/symbol/color/logo-system-design-symbol-color-48px.png",
+      "role": "symbol-png",
+      "sha256": "594199e3f5cfe45e1b5aba5fdfdf2cf05320cde7a7ce0594e7c6b77b852fb619",
+      "size": 48,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "color",
+      "width": 48
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-symbol-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "symbol-png",
+          "size": 512,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 512,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/symbol/color/logo-system-design-symbol-color-512px.png",
+      "role": "symbol-png",
+      "sha256": "eba409153d2784efd1d42e7d2fbaa316452ec4179172b63fe81f4509727a43f9",
+      "size": 512,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "color",
+      "width": 512
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-symbol-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "symbol-png",
+          "size": 64,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 64,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/symbol/color/logo-system-design-symbol-color-64px.png",
+      "role": "symbol-png",
+      "sha256": "86eb4d1087d78b790498372e13722b844166ddbe144835beaa30c4cf0e1b1a64",
+      "size": 64,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "color",
+      "width": 64
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-symbol-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "symbol-png",
+          "size": 96,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 96,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/symbol/color/logo-system-design-symbol-color-96px.png",
+      "role": "symbol-png",
+      "sha256": "a7d8f9fb9849f95c19212387356e5bc7b2304822efa1e8a1c1afb6da87e2687e",
+      "size": 96,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "color",
+      "width": 96
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-symbol-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "symbol-png",
+          "size": 1024,
+          "variant": "white"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 1024,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/symbol/white/logo-system-design-symbol-white-1024px.png",
+      "role": "symbol-png",
+      "sha256": "6924cff3c90bc9cb306d2a65a7ddc25bff3354892e3bdae0960390a379e8538e",
+      "size": 1024,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "white",
+      "width": 1024
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-symbol-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "symbol-png",
+          "size": 128,
+          "variant": "white"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 128,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/symbol/white/logo-system-design-symbol-white-128px.png",
+      "role": "symbol-png",
+      "sha256": "e55e97eef87cddfde552e0a4912b13ee77f1d8cd382e92860dcf54e019ca8b8b",
+      "size": 128,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "white",
+      "width": 128
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-symbol-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "symbol-png",
+          "size": 16,
+          "variant": "white"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 16,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/symbol/white/logo-system-design-symbol-white-16px.png",
+      "role": "symbol-png",
+      "sha256": "6cb3739911afb066d9f88624a9d2f47b92fdf2d15487b5292b5a74304b3c1e35",
+      "size": 16,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "white",
+      "width": 16
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-symbol-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "symbol-png",
+          "size": 20,
+          "variant": "white"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 20,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/symbol/white/logo-system-design-symbol-white-20px.png",
+      "role": "symbol-png",
+      "sha256": "dc6d6a662dc49444a877aa20aff18a976731fd3bae980df918b9f06f01f6bdd6",
+      "size": 20,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "white",
+      "width": 20
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-symbol-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "symbol-png",
+          "size": 24,
+          "variant": "white"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 24,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/symbol/white/logo-system-design-symbol-white-24px.png",
+      "role": "symbol-png",
+      "sha256": "c714169f976de82163f11ebb01d5a6c44037dc53844678d86e3d4ef0223b4cbb",
+      "size": 24,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "white",
+      "width": 24
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-symbol-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "symbol-png",
+          "size": 256,
+          "variant": "white"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 256,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/symbol/white/logo-system-design-symbol-white-256px.png",
+      "role": "symbol-png",
+      "sha256": "b67ec43acfb0c4f727fb9da7f0400efb646d878602f1770b793ac45d6ef63549",
+      "size": 256,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "white",
+      "width": 256
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-symbol-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "symbol-png",
+          "size": 32,
+          "variant": "white"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 32,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/symbol/white/logo-system-design-symbol-white-32px.png",
+      "role": "symbol-png",
+      "sha256": "4c9142048000152526ffdc10b342044884f6527ba6b70bb11e93a88fc2a812eb",
+      "size": 32,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "white",
+      "width": 32
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-symbol-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "symbol-png",
+          "size": 48,
+          "variant": "white"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 48,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/symbol/white/logo-system-design-symbol-white-48px.png",
+      "role": "symbol-png",
+      "sha256": "8bf8b2f6232933de334b97b3c3ba7b132737187ede9b7d3441027535c9a35158",
+      "size": 48,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "white",
+      "width": 48
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-symbol-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "symbol-png",
+          "size": 512,
+          "variant": "white"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 512,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/symbol/white/logo-system-design-symbol-white-512px.png",
+      "role": "symbol-png",
+      "sha256": "7bef245747d363488476629f40c58ce0a503a71f7e15c66f2d21ab55d8fb3de6",
+      "size": 512,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "white",
+      "width": 512
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-symbol-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "symbol-png",
+          "size": 64,
+          "variant": "white"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 64,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/symbol/white/logo-system-design-symbol-white-64px.png",
+      "role": "symbol-png",
+      "sha256": "0093f2ef2467aaf6ed0feeae953589c6467293563ee55ac0b0cdb1b48d5a193b",
+      "size": 64,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "white",
+      "width": 64
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-symbol-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "symbol-png",
+          "size": 96,
+          "variant": "white"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 96,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/symbol/white/logo-system-design-symbol-white-96px.png",
+      "role": "symbol-png",
+      "sha256": "58dfc30560ea6806edf93a4a24a0a1aab5f2e1bdf1ae00ac724c4b6680feea98",
+      "size": 96,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "white",
+      "width": 96
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-favicon-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "favicon",
+          "size": 16,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 16,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/system-icons/logo-system-design-favicon-16px.png",
+      "role": "favicon",
+      "sha256": "e5d1a017388c4fa748b4ed890d023d88a448c7a7146f3363e180dbe2cf662456",
+      "size": 16,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "color",
+      "width": 16
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-favicon-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "favicon",
+          "size": 32,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 32,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/system-icons/logo-system-design-favicon-32px.png",
+      "role": "favicon",
+      "sha256": "44c3b35f684129421e189a11bf068611745f455cbe9a12538496ac41c7ccd937",
+      "size": 32,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "color",
+      "width": 32
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-favicon-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "favicon",
+          "size": 48,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 48,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/system-icons/logo-system-design-favicon-48px.png",
+      "role": "favicon",
+      "sha256": "594199e3f5cfe45e1b5aba5fdfdf2cf05320cde7a7ce0594e7c6b77b852fb619",
+      "size": 48,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "color",
+      "width": 48
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-favicon-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "favicon",
+          "size": 64,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 64,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/system-icons/logo-system-design-favicon-64px.png",
+      "role": "favicon",
+      "sha256": "86eb4d1087d78b790498372e13722b844166ddbe144835beaa30c4cf0e1b1a64",
+      "size": 64,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "color",
+      "width": 64
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-tray-icon-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "symbol",
+          "role": "tray-icon",
+          "size": 22,
+          "variant": "black"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 22,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": "RGBA",
+      "path": "png-assets/system-icons/logo-system-design-tray-monochrome-template-22px.png",
+      "role": "tray-icon",
+      "sha256": "2be066bca98f39bfb7821088671327738f40dd62862942df10af09605fd5bde3",
+      "size": 22,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "black",
+      "width": 22
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "vertical",
+          "role": "lockup-png",
+          "size": 1024,
+          "variant": "black"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 1024,
+      "include_in_zip": true,
+      "layout": "vertical",
+      "mode": "RGBA",
+      "path": "png-assets/vertical-lockup/black/logo-system-design-vertical-lockup-black-1024px.png",
+      "role": "lockup-png",
+      "sha256": "2ef2611b2aa2eae2fe5f6350ce2bd04c141e601646da330f319c9ec4541c75af",
+      "size": 1024,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "black",
+      "width": 1024
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "vertical",
+          "role": "lockup-png",
+          "size": 2048,
+          "variant": "black"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 2048,
+      "include_in_zip": true,
+      "layout": "vertical",
+      "mode": "RGBA",
+      "path": "png-assets/vertical-lockup/black/logo-system-design-vertical-lockup-black-2048px.png",
+      "role": "lockup-png",
+      "sha256": "c664a375d51a12ab96c4f5e48a3d0e5d1864fdb534cb812bb021421ade1309ac",
+      "size": 2048,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "black",
+      "width": 2048
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "vertical",
+          "role": "lockup-png",
+          "size": 512,
+          "variant": "black"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 512,
+      "include_in_zip": true,
+      "layout": "vertical",
+      "mode": "RGBA",
+      "path": "png-assets/vertical-lockup/black/logo-system-design-vertical-lockup-black-512px.png",
+      "role": "lockup-png",
+      "sha256": "546bc94ef0221cc8851f798424fdb0e1c2d4c4ffa2375cddee1281bcd9040f61",
+      "size": 512,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "black",
+      "width": 512
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "vertical",
+          "role": "lockup-png",
+          "size": 1024,
+          "variant": "dark-background"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 1024,
+      "include_in_zip": true,
+      "layout": "vertical",
+      "mode": "RGBA",
+      "path": "png-assets/vertical-lockup/dark-background/logo-system-design-vertical-lockup-dark-background-1024px.png",
+      "role": "lockup-png",
+      "sha256": "05320f5aaecccca6bc13cb2afba09123de8674494e0bdd2593f8483b0faa46ca",
+      "size": 1024,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": false,
+      "variant": "dark-background",
+      "width": 1024
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "vertical",
+          "role": "lockup-png",
+          "size": 2048,
+          "variant": "dark-background"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 2048,
+      "include_in_zip": true,
+      "layout": "vertical",
+      "mode": "RGBA",
+      "path": "png-assets/vertical-lockup/dark-background/logo-system-design-vertical-lockup-dark-background-2048px.png",
+      "role": "lockup-png",
+      "sha256": "b2e5ab0767859b2623110edee7a3a9f4d1085f558ec4fc3b46e456423281c64f",
+      "size": 2048,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": false,
+      "variant": "dark-background",
+      "width": 2048
+    },
+    {
+      "background": "#12091E",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "#12091E",
+          "layout": "vertical",
+          "role": "lockup-png",
+          "size": 512,
+          "variant": "dark-background"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 512,
+      "include_in_zip": true,
+      "layout": "vertical",
+      "mode": "RGBA",
+      "path": "png-assets/vertical-lockup/dark-background/logo-system-design-vertical-lockup-dark-background-512px.png",
+      "role": "lockup-png",
+      "sha256": "f9aaef0095013df3585a9585a0851864380fed4577f385f192a8c9838cb76e69",
+      "size": 512,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": false,
+      "variant": "dark-background",
+      "width": 512
+    },
+    {
+      "background": "#F8F4FF",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "#F8F4FF",
+          "layout": "vertical",
+          "role": "lockup-png",
+          "size": 1024,
+          "variant": "light-background"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 1024,
+      "include_in_zip": true,
+      "layout": "vertical",
+      "mode": "RGBA",
+      "path": "png-assets/vertical-lockup/light-background/logo-system-design-vertical-lockup-light-background-1024px.png",
+      "role": "lockup-png",
+      "sha256": "f5a79f863379041a705183d005f299a0669a32ad7f2a096378f60845c1243c40",
+      "size": 1024,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": false,
+      "variant": "light-background",
+      "width": 1024
+    },
+    {
+      "background": "#F8F4FF",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "#F8F4FF",
+          "layout": "vertical",
+          "role": "lockup-png",
+          "size": 2048,
+          "variant": "light-background"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 2048,
+      "include_in_zip": true,
+      "layout": "vertical",
+      "mode": "RGBA",
+      "path": "png-assets/vertical-lockup/light-background/logo-system-design-vertical-lockup-light-background-2048px.png",
+      "role": "lockup-png",
+      "sha256": "066cf4853f7ec7d18aa9ce334623e4038dc00188ca764f00dfe1926836dd5778",
+      "size": 2048,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": false,
+      "variant": "light-background",
+      "width": 2048
+    },
+    {
+      "background": "#F8F4FF",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "#F8F4FF",
+          "layout": "vertical",
+          "role": "lockup-png",
+          "size": 512,
+          "variant": "light-background"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 512,
+      "include_in_zip": true,
+      "layout": "vertical",
+      "mode": "RGBA",
+      "path": "png-assets/vertical-lockup/light-background/logo-system-design-vertical-lockup-light-background-512px.png",
+      "role": "lockup-png",
+      "sha256": "5e64e4671c909964665b00a8096249088e5cb6b127d4e5752b7c9cda7d065e48",
+      "size": 512,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": false,
+      "variant": "light-background",
+      "width": 512
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "vertical",
+          "role": "lockup-png",
+          "size": 1024,
+          "variant": "transparent-dark"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 1024,
+      "include_in_zip": true,
+      "layout": "vertical",
+      "mode": "RGBA",
+      "path": "png-assets/vertical-lockup/transparent-dark/logo-system-design-vertical-lockup-transparent-dark-1024px.png",
+      "role": "lockup-png",
+      "sha256": "5a92b3fdf2639fc1f882acbb1975dfbad0ae2b67d85fd30af703faf8df0cd414",
+      "size": 1024,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "transparent-dark",
+      "width": 1024
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "vertical",
+          "role": "lockup-png",
+          "size": 2048,
+          "variant": "transparent-dark"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 2048,
+      "include_in_zip": true,
+      "layout": "vertical",
+      "mode": "RGBA",
+      "path": "png-assets/vertical-lockup/transparent-dark/logo-system-design-vertical-lockup-transparent-dark-2048px.png",
+      "role": "lockup-png",
+      "sha256": "098d94e96f3ac3ed11d48f5c8a550ba6603a2753bde8ec11a901dff94a4c50b4",
+      "size": 2048,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "transparent-dark",
+      "width": 2048
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "vertical",
+          "role": "lockup-png",
+          "size": 512,
+          "variant": "transparent-dark"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 512,
+      "include_in_zip": true,
+      "layout": "vertical",
+      "mode": "RGBA",
+      "path": "png-assets/vertical-lockup/transparent-dark/logo-system-design-vertical-lockup-transparent-dark-512px.png",
+      "role": "lockup-png",
+      "sha256": "0fdc6889dea0d3a3381c0d58f23731d5543463bfe02f73cc934fe6965f58d6f0",
+      "size": 512,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "transparent-dark",
+      "width": 512
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "vertical",
+          "role": "lockup-png",
+          "size": 1024,
+          "variant": "transparent-light"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 1024,
+      "include_in_zip": true,
+      "layout": "vertical",
+      "mode": "RGBA",
+      "path": "png-assets/vertical-lockup/transparent-light/logo-system-design-vertical-lockup-transparent-light-1024px.png",
+      "role": "lockup-png",
+      "sha256": "d9dbe0d31fb25ba02a041df90fd8c7be67d812d0aae36a14880aca5448157c5e",
+      "size": 1024,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "transparent-light",
+      "width": 1024
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "vertical",
+          "role": "lockup-png",
+          "size": 2048,
+          "variant": "transparent-light"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 2048,
+      "include_in_zip": true,
+      "layout": "vertical",
+      "mode": "RGBA",
+      "path": "png-assets/vertical-lockup/transparent-light/logo-system-design-vertical-lockup-transparent-light-2048px.png",
+      "role": "lockup-png",
+      "sha256": "7a8b4d3e14654392c6a968b1a027446068620a18a4c8a5c76d0970f3b935d811",
+      "size": 2048,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "transparent-light",
+      "width": 2048
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "vertical",
+          "role": "lockup-png",
+          "size": 512,
+          "variant": "transparent-light"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 512,
+      "include_in_zip": true,
+      "layout": "vertical",
+      "mode": "RGBA",
+      "path": "png-assets/vertical-lockup/transparent-light/logo-system-design-vertical-lockup-transparent-light-512px.png",
+      "role": "lockup-png",
+      "sha256": "401fe0ba4c5f4db26920d014decc27584beaffa9f1ab46df7ec0533f34da6ff5",
+      "size": 512,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "transparent-light",
+      "width": 512
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "vertical",
+          "role": "lockup-png",
+          "size": 1024,
+          "variant": "white"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 1024,
+      "include_in_zip": true,
+      "layout": "vertical",
+      "mode": "RGBA",
+      "path": "png-assets/vertical-lockup/white/logo-system-design-vertical-lockup-white-1024px.png",
+      "role": "lockup-png",
+      "sha256": "d9dbe0d31fb25ba02a041df90fd8c7be67d812d0aae36a14880aca5448157c5e",
+      "size": 1024,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "white",
+      "width": 1024
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "vertical",
+          "role": "lockup-png",
+          "size": 2048,
+          "variant": "white"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 2048,
+      "include_in_zip": true,
+      "layout": "vertical",
+      "mode": "RGBA",
+      "path": "png-assets/vertical-lockup/white/logo-system-design-vertical-lockup-white-2048px.png",
+      "role": "lockup-png",
+      "sha256": "7a8b4d3e14654392c6a968b1a027446068620a18a4c8a5c76d0970f3b935d811",
+      "size": 2048,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "white",
+      "width": 2048
+    },
+    {
+      "background": "transparent",
+      "derivation_recipe": {
+        "algorithm": "render-lockup-png-v1",
+        "inputs": {
+          "background": "transparent",
+          "layout": "vertical",
+          "role": "lockup-png",
+          "size": 512,
+          "variant": "white"
+        },
+        "schema_version": 1
+      },
+      "format": "png",
+      "height": 512,
+      "include_in_zip": true,
+      "layout": "vertical",
+      "mode": "RGBA",
+      "path": "png-assets/vertical-lockup/white/logo-system-design-vertical-lockup-white-512px.png",
+      "role": "lockup-png",
+      "sha256": "401fe0ba4c5f4db26920d014decc27584beaffa9f1ab46df7ec0533f34da6ff5",
+      "size": 512,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": true,
+      "variant": "white",
+      "width": 512
+    },
+    {
+      "background": null,
+      "derivation_recipe": {
+        "algorithm": "compose-vector-variant-v1",
+        "inputs": {
+          "background": null,
+          "layout": "horizontal",
+          "role": "vector-variant",
+          "size": null,
+          "variant": "black"
+        },
+        "schema_version": 1
+      },
+      "format": "svg",
+      "height": null,
+      "include_in_zip": true,
+      "layout": "horizontal",
+      "mode": null,
+      "path": "vector-variants/horizontal-lockup/black/logo-system-design-horizontal-lockup-black.svg",
+      "role": "vector-variant",
+      "sha256": "c915ea9371d326fd3c17fe638063f0deb866652f3763662205e61c388a82e827",
+      "size": null,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": null,
+      "variant": "black",
+      "width": null
+    },
+    {
+      "background": null,
+      "derivation_recipe": {
+        "algorithm": "compose-vector-variant-v1",
+        "inputs": {
+          "background": null,
+          "layout": "horizontal",
+          "role": "vector-variant",
+          "size": null,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "svg",
+      "height": null,
+      "include_in_zip": true,
+      "layout": "horizontal",
+      "mode": null,
+      "path": "vector-variants/horizontal-lockup/color/logo-system-design-horizontal-lockup-color.svg",
+      "role": "vector-variant",
+      "sha256": "01cf7910b6520d81961e4de2ed4e8dc857c54fe84c4710b6b939ee40bce660aa",
+      "size": null,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": null,
+      "variant": "color",
+      "width": null
+    },
+    {
+      "background": null,
+      "derivation_recipe": {
+        "algorithm": "compose-vector-variant-v1",
+        "inputs": {
+          "background": null,
+          "layout": "horizontal",
+          "role": "vector-variant",
+          "size": null,
+          "variant": "white"
+        },
+        "schema_version": 1
+      },
+      "format": "svg",
+      "height": null,
+      "include_in_zip": true,
+      "layout": "horizontal",
+      "mode": null,
+      "path": "vector-variants/horizontal-lockup/white/logo-system-design-horizontal-lockup-white.svg",
+      "role": "vector-variant",
+      "sha256": "d2d19393d074090760292d8ac138b35ca3e61bd4b61fda8d0ee40c993e36d950",
+      "size": null,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": null,
+      "variant": "white",
+      "width": null
+    },
+    {
+      "background": null,
+      "derivation_recipe": {
+        "algorithm": "compose-vector-variant-v1",
+        "inputs": {
+          "background": null,
+          "layout": "symbol",
+          "role": "vector-variant",
+          "size": null,
+          "variant": "black"
+        },
+        "schema_version": 1
+      },
+      "format": "svg",
+      "height": null,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": null,
+      "path": "vector-variants/symbol/black/logo-system-design-symbol-black.svg",
+      "role": "vector-variant",
+      "sha256": "23d4fb37c9c89616866832ab6c8d7de131f25ee3c2b39e18000dd34290ffc608",
+      "size": null,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": null,
+      "variant": "black",
+      "width": null
+    },
+    {
+      "background": null,
+      "derivation_recipe": {
+        "algorithm": "compose-vector-variant-v1",
+        "inputs": {
+          "background": null,
+          "layout": "symbol",
+          "role": "vector-variant",
+          "size": null,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "svg",
+      "height": null,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": null,
+      "path": "vector-variants/symbol/color/logo-system-design-symbol-color.svg",
+      "role": "vector-variant",
+      "sha256": "50bd766d3b8c4e086ba7fe03691cf5d199ebb9c809676fefecaaedb7852de400",
+      "size": null,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": null,
+      "variant": "color",
+      "width": null
+    },
+    {
+      "background": null,
+      "derivation_recipe": {
+        "algorithm": "compose-vector-variant-v1",
+        "inputs": {
+          "background": null,
+          "layout": "symbol",
+          "role": "vector-variant",
+          "size": null,
+          "variant": "white"
+        },
+        "schema_version": 1
+      },
+      "format": "svg",
+      "height": null,
+      "include_in_zip": true,
+      "layout": "symbol",
+      "mode": null,
+      "path": "vector-variants/symbol/white/logo-system-design-symbol-white.svg",
+      "role": "vector-variant",
+      "sha256": "098fc070307cb4183320a011230c2f00a4bcbf52674cb841fbd69f71dd717ed8",
+      "size": null,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": null,
+      "variant": "white",
+      "width": null
+    },
+    {
+      "background": null,
+      "derivation_recipe": {
+        "algorithm": "compose-vector-variant-v1",
+        "inputs": {
+          "background": null,
+          "layout": "vertical",
+          "role": "vector-variant",
+          "size": null,
+          "variant": "black"
+        },
+        "schema_version": 1
+      },
+      "format": "svg",
+      "height": null,
+      "include_in_zip": true,
+      "layout": "vertical",
+      "mode": null,
+      "path": "vector-variants/vertical-lockup/black/logo-system-design-vertical-lockup-black.svg",
+      "role": "vector-variant",
+      "sha256": "a92d6a88b076f4d14da830be52e479777a53696e80710a94545e49c231202a69",
+      "size": null,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": null,
+      "variant": "black",
+      "width": null
+    },
+    {
+      "background": null,
+      "derivation_recipe": {
+        "algorithm": "compose-vector-variant-v1",
+        "inputs": {
+          "background": null,
+          "layout": "vertical",
+          "role": "vector-variant",
+          "size": null,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "svg",
+      "height": null,
+      "include_in_zip": true,
+      "layout": "vertical",
+      "mode": null,
+      "path": "vector-variants/vertical-lockup/color/logo-system-design-vertical-lockup-color.svg",
+      "role": "vector-variant",
+      "sha256": "c841933b220cbde338cdcb72ae44669dd6529c61a447d3e63a55e02a84aed6f7",
+      "size": null,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": null,
+      "variant": "color",
+      "width": null
+    },
+    {
+      "background": null,
+      "derivation_recipe": {
+        "algorithm": "compose-vector-variant-v1",
+        "inputs": {
+          "background": null,
+          "layout": "vertical",
+          "role": "vector-variant",
+          "size": null,
+          "variant": "white"
+        },
+        "schema_version": 1
+      },
+      "format": "svg",
+      "height": null,
+      "include_in_zip": true,
+      "layout": "vertical",
+      "mode": null,
+      "path": "vector-variants/vertical-lockup/white/logo-system-design-vertical-lockup-white.svg",
+      "role": "vector-variant",
+      "sha256": "f5753c11db5bf87755ff3ee9a527a6e8b7fdd4c683217ca8308c7e60e3a01e5e",
+      "size": null,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": null,
+      "variant": "white",
+      "width": null
+    },
+    {
+      "background": null,
+      "derivation_recipe": {
+        "algorithm": "compose-vector-variant-v1",
+        "inputs": {
+          "background": null,
+          "layout": "wordmark",
+          "role": "vector-variant",
+          "size": null,
+          "variant": "black"
+        },
+        "schema_version": 1
+      },
+      "format": "svg",
+      "height": null,
+      "include_in_zip": true,
+      "layout": "wordmark",
+      "mode": null,
+      "path": "vector-variants/wordmark/black/logo-system-design-wordmark-black.svg",
+      "role": "vector-variant",
+      "sha256": "041902c5268b4dfdb02114ef88b9a95b6d84051f0519abfe14a68750c68c70ec",
+      "size": null,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": null,
+      "variant": "black",
+      "width": null
+    },
+    {
+      "background": null,
+      "derivation_recipe": {
+        "algorithm": "compose-vector-variant-v1",
+        "inputs": {
+          "background": null,
+          "layout": "wordmark",
+          "role": "vector-variant",
+          "size": null,
+          "variant": "color"
+        },
+        "schema_version": 1
+      },
+      "format": "svg",
+      "height": null,
+      "include_in_zip": true,
+      "layout": "wordmark",
+      "mode": null,
+      "path": "vector-variants/wordmark/color/logo-system-design-wordmark-color.svg",
+      "role": "vector-variant",
+      "sha256": "37e3404eca2cbe7988fcc92ac18207decd2c8c1a4b44859b41408836179f0a75",
+      "size": null,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": null,
+      "variant": "color",
+      "width": null
+    },
+    {
+      "background": null,
+      "derivation_recipe": {
+        "algorithm": "compose-vector-variant-v1",
+        "inputs": {
+          "background": null,
+          "layout": "wordmark",
+          "role": "vector-variant",
+          "size": null,
+          "variant": "white"
+        },
+        "schema_version": 1
+      },
+      "format": "svg",
+      "height": null,
+      "include_in_zip": true,
+      "layout": "wordmark",
+      "mode": null,
+      "path": "vector-variants/wordmark/white/logo-system-design-wordmark-white.svg",
+      "role": "vector-variant",
+      "sha256": "135792443a7d38a523483dc3eadfe5e208bf521b0d6125ad246ebd74094cf508",
+      "size": null,
+      "source_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+      "transparent": null,
+      "variant": "white",
+      "width": null
+    }
+  ],
+  "brand": {
+    "display_name": "logo-system-design",
+    "id": "logo-system-design",
+    "language": "en-US"
+  },
+  "credits": {
+    "visible": true
+  },
+  "design_record": {
+    "approval": {
+      "approval_board_sha256": "d6f9f8f923e1645ef5fc6097d928ce1161206e6b35d4a4f89ff907820c757c49",
+      "approved_at": "2026-07-14T03:49:41Z",
+      "source": "user-message",
+      "status": "approved"
+    },
+    "derivation_history": [],
+    "direction_decision": {
+      "action": "select",
+      "batch_id": "promo-directions-01",
+      "evidence": {
+        "confirmed_at": "2026-07-14T11:15:42+08:00",
+        "displayed_asset_hashes": {
+          "concept_board": "6f0d4b737d2a911e86073ec5b0d026b952f1ccc5a4144d2a0d3d5fb4aca6167c"
+        },
+        "source": "user-message"
+      },
+      "result_direction_id": "B",
+      "source_directions": [
+        {
+          "batch_id": "promo-directions-01",
+          "direction_id": "B"
+        }
+      ]
+    },
+    "directions": [
+      {
+        "concept_board_sha256": "6f0d4b737d2a911e86073ec5b0d026b952f1ccc5a4144d2a0d3d5fb4aca6167c",
+        "construction_methods": [
+          "modular four-stage system",
+          "verified-core negative space"
+        ],
+        "id": "A",
+        "metaphor": "A four-stage proof loop orbiting one confirmed core.",
+        "prompt_sha256": "abc6eeb6516b634cbcd06558cde9310bc5f0b80b8cdf90c3c4704cae177909b7",
+        "proposition": "Every ambiguous brief can become a traceable, verified brand system.",
+        "score": 4.5,
+        "similarity_risk": "Rounded loops are common in software; distinctiveness depends on the asymmetric four-stage rhythm, verified core and non-infinity construction.",
+        "strategy": "Make auditability itself the brand: a visible modular proof loop differentiates the Skill from one-shot logo generators.",
+        "tradeoffs": "The strongest engineering and verification story, but it is more systematic than expressive and needs careful simplification at favicon size."
+      },
+      {
+        "concept_board_sha256": "6f0d4b737d2a911e86073ec5b0d026b952f1ccc5a4144d2a0d3d5fb4aca6167c",
+        "construction_methods": [
+          "geometric LS monogram",
+          "angular toolpath fold"
+        ],
+        "id": "B",
+        "metaphor": "An LS toolpath being cut and folded into a finished glyph.",
+        "prompt_sha256": "abc6eeb6516b634cbcd06558cde9310bc5f0b80b8cdf90c3c4704cae177909b7",
+        "proposition": "Forge raw intent into an ownable identity system.",
+        "score": 4.4,
+        "similarity_risk": "Angular S monograms are crowded; the L spine, forging sequence and asymmetric terminal must remain unmistakable.",
+        "strategy": "Lead with creative transformation: turn the Skill name into a forged geometric glyph that dramatizes raw intent becoming resolved form.",
+        "tradeoffs": "The most expressive and launch-ready direction, but the monogram needs rigorous optical refinement to avoid reading as a generic S or code-tool badge."
+      },
+      {
+        "concept_board_sha256": "6f0d4b737d2a911e86073ec5b0d026b952f1ccc5a4144d2a0d3d5fb4aca6167c",
+        "construction_methods": [
+          "dual-frame negative space",
+          "shared editorial aperture"
+        ],
+        "id": "C",
+        "metaphor": "Two offset framing systems aligning around one human choice point.",
+        "prompt_sha256": "abc6eeb6516b634cbcd06558cde9310bc5f0b80b8cdf90c3c4704cae177909b7",
+        "proposition": "Human judgment scales through one visible creative system.",
+        "score": 4.3,
+        "similarity_risk": "Brackets are common in developer brands; the paired frames, central choice point and editorial asymmetry must distinguish it from generic code icons.",
+        "strategy": "Own human creative control at machine scale: present the Skill as a shared platform where explicit human judgment shapes every automated expansion.",
+        "tradeoffs": "The warmest and most open-source-friendly direction, but its collaborative metaphor is less immediately tied to verification than the proof-loop concept."
+      }
+    ],
+    "lock": {
+      "combined_sha256": "a523e06d8dd9cfcfa7d5ada379007077284f9990c4c76187d62560b7655d7e0c",
+      "palette_sha256": "0307603a58cc1cdfd9d35673f017d69cf31a6ef00dcc1f718390b1df1d6df668",
+      "symbol_sha256": "325fc4d46d646df66a13268311cff0bec1ebfffd85530c979eb57d8d457c368f",
+      "wordmark_sha256": "99612fe37ce9d13c732974670e4f01983a91f01a7bef451f987f8ffb5685a4eb"
+    },
+    "route": "new-brand",
+    "selected_direction_id": "B",
+    "strategy_summary": "Express the complete loop from ambiguous intent to a verified brand package through a forged LS toolpath, while preserving explicit human direction and master-lock gates."
+  },
+  "locale": {
+    "contract_id": "en-US-v1",
+    "contract_sha256": "2b49f471bf71296cd6639f78fe6b49d259f8eb44a81c25b0ed318212a1f702ac",
+    "fallback_used": false,
+    "pack_sha256": "2b326ddcc19eda5be475003f6b2d1dbd781f03e067374176ede2cb1b56841970",
+    "requested": "en-US",
+    "resolved": "en-US",
+    "resolved_contract": {
+      "approval_board": {
+        "explanation": "Rendered locally from the production SVG files; this is not an image-generation interpretation.",
+        "palette": "LOCKED PRIMARY PALETTE",
+        "symbol": "SYMBOL.SVG",
+        "symbol_hash_label": "symbol",
+        "title": "EXACT SVG MASTER APPROVAL",
+        "wordmark": "WORDMARK.SVG",
+        "wordmark_hash_label": "wordmark"
+      },
+      "asset_tokens": {
+        "favicon": "favicon",
+        "master_suffix": "production-master",
+        "social_avatar": "social-avatar",
+        "tray_template": "tray-monochrome-template"
+      },
+      "contract_id": "en-US-v1",
+      "default_positioning": "A brand identity system shaped by strategy, explicit approval, and deterministic production.",
+      "defaults": {
+        "font_family": "User-provided wordmark SVG",
+        "font_license": "Unknown; confirm before commercial use"
+      },
+      "file_names": {
+        "app": "app-icons",
+        "approval_board": "{{brand_name}}-master-approval-board.png",
+        "approval_evidence": "approval-evidence",
+        "approval_report": "{{brand_name}}-master-approval-report.json",
+        "atlas": "guideline-atlas",
+        "black": "black",
+        "checkpoint_proof": "{{brand_name}}-session-checkpoint-proof.json",
+        "color": "color",
+        "contact": "{{brand_name}}-brand-atlas-overview.png",
+        "guide": "{{brand_name}}-brand-integration-guide.md",
+        "horizontal": "horizontal-lockup",
+        "manifest": "brand-asset-manifest.json",
+        "master": "master-svg",
+        "pdf": "{{brand_name}}-brand-guidelines.pdf",
+        "png": "png-assets",
+        "report": "build-report.json",
+        "social": "social-media",
+        "symbol": "symbol",
+        "system": "system-icons",
+        "system_title": "brand-identity-system",
+        "vector": "vector-variants",
+        "vertical": "vertical-lockup",
+        "white": "white",
+        "wordmark": "wordmark",
+        "zip": "{{brand_name}}-brand-identity-package.zip"
+      },
+      "footer_credit": "Logo System Design by Shy",
+      "integration_guide_template": "# {{brand_name}} brand asset integration guide\n\n> Profile: {{profile}} · Locale: {{locale}}\n\n## Scope\n\nThis guide maps product scenarios to approved assets. It does not modify product code, existing icons, application names, or UI.\n\n## Recommended mapping\n\n| Scenario | Asset | Notes |\n|---|---|---|\n| App icon | {{app_icon_1024}} | Convert to ICNS/ICO during platform packaging; preserve the safe area |\n| macOS tray | {{tray_icon}} | Use the monochrome template, not the color app icon |\n| Website favicon | {{favicon_32}} | Available sizes: {{favicon_sizes}} px |\n| Web/app header | {{horizontal_lockup}} | Use the dark-word version on light backgrounds and white on dark backgrounds |\n| Launch/brand page | {{vertical_lockup}} | Preserve the minimum clear space |\n| Social avatar | {{social_avatar}} | Preview circular crops and avoid adding another border |\n| Print and large sizes | {{vector_master}} | Prefer SVG; never enlarge a small PNG |\n\n## Palette\n\n{{palette_notes}}\n\n## Typography and licensing\n\n{{font_notes}}\n\n## Do not\n\n- Do not stretch, skew, outline, or recolor;\n- Do not crop away part of a lockup;\n- Do not place the color mark on low-contrast or complex imagery;\n- Do not extract a logo from a concept board;\n- Do not bypass the product's own icon build and signing workflow.\n\n{{visible_credits}}\n",
+      "integration_labels": {
+        "app": "App",
+        "brand_page": "Brand page",
+        "favicon": "Favicon",
+        "header": "Header",
+        "horizontal_lockup": "horizontal lockup",
+        "monochrome_template": "monochrome template",
+        "print": "Print",
+        "rounded_icon": "rounded icon",
+        "svg_master": "SVG master",
+        "tray": "Tray",
+        "vertical_lockup": "vertical lockup"
+      },
+      "labels": {
+        "dark_color": "Dark",
+        "horizontal": "Horizontal lockup",
+        "ink_color": "Ink",
+        "integration": "Recommended integration",
+        "license_record": "License record",
+        "light_color": "Light",
+        "minimum_size": "Minimum size",
+        "package": "Brand package",
+        "primary_color": "Primary",
+        "symbol": "Symbol",
+        "typography_source": "Typography / wordmark source",
+        "wordmark": "Wordmark"
+      },
+      "locale": "en-US",
+      "package_root_suffix": "brand-identity-system",
+      "page_subtitles": [
+        "From locked masters to complete application assets",
+        "Locked symbol and wordmark SVG masters define one source-of-truth set",
+        "Grids explain relationships but never replace optical judgment",
+        "Color serves the brand promise rather than substituting for strategy",
+        "Horizontal, vertical, light, dark and monochrome variants",
+        "Dedicated exports for apps, tray, favicon and social avatars",
+        "Record licensing; the outlined wordmark SVG is the production source",
+        "Protect proportion, color, clear space and master lineage",
+        "Explicit file mappings without modifying product code"
+      ],
+      "page_titles": [
+        "Brand Identity System",
+        "Locked Masters",
+        "Construction, Clear Space & Minimum Size",
+        "Color & Monochrome",
+        "Lockups & Backgrounds",
+        "Applications & Small Sizes",
+        "Wordmark, Typography & Voice",
+        "Correct & Incorrect Use",
+        "Delivery Structure & Integration"
+      ],
+      "pdf": {
+        "subject": "Production-ready brand identity guidelines",
+        "title_suffix": "Brand Identity System"
+      },
+      "shape_names": {
+        "circle": "circle",
+        "rounded": "rounded",
+        "square": "square"
+      },
+      "svg_titles": {
+        "horizontal": "horizontal lockup",
+        "symbol": "symbol",
+        "vertical": "vertical lockup",
+        "wordmark": "wordmark"
+      },
+      "system_name": "Brand Identity System",
+      "usage_rules": [
+        [
+          "check",
+          "Use production SVG/PNG assets, never screenshots from concept boards"
+        ],
+        [
+          "check",
+          "Choose the correct version for light or dark backgrounds"
+        ],
+        [
+          "check",
+          "Use the dedicated symbol export at small sizes"
+        ],
+        [
+          "cross",
+          "Do not stretch, skew, outline, or recolor the mark"
+        ],
+        [
+          "cross",
+          "Do not alter symbol-to-wordmark proportions"
+        ],
+        [
+          "cross",
+          "Do not bypass font, licensing, or trademark risk records"
+        ]
+      ],
+      "variant_names": {
+        "dark-background": "dark-background",
+        "light-background": "light-background",
+        "transparent-dark": "transparent-dark",
+        "transparent-light": "transparent-light"
+      }
+    }
+  },
+  "master_lock_attestation": {
+    "approval_assurance": "session-evidence-structurally-validated",
+    "approval_board_sha256": "d6f9f8f923e1645ef5fc6097d928ce1161206e6b35d4a4f89ff907820c757c49",
+    "approval_report": {
+      "approval_board_sha256": "d6f9f8f923e1645ef5fc6097d928ce1161206e6b35d4a4f89ff907820c757c49",
+      "displayed_at": "2026-07-14T03:47:02.470167+00:00",
+      "locale": {
+        "requested": "en-US",
+        "resolved": "en-US"
+      },
+      "palette_sha256": "a2e058a03bb3aee898a173eef607d77d423208d9565c1939bec9f9d533c53773",
+      "render_input_sha256": "2fac07db618ad2bd4c6a6dbd262cb9d03b7b3fc663f2db7cc2a22f81e631c3c2",
+      "rendered_at": "2026-07-14T03:46:36.876783+00:00",
+      "renderer": {
+        "components_sha256": "edfd78ee83f22e33b89066ef6435a0352ed3303fd2026244340187de95696f7b",
+        "implementation": "sips",
+        "implementation_sha256": "e893abb712ee4799b10f4756943d9310229ddbaebea752ca9cd39a58240edcdf",
+        "name": "sips",
+        "trust_boundary": "hash-bound-executable",
+        "version": "sips-316"
+      },
+      "source": "exact-local-svg-render",
+      "symbol_sha256": "325fc4d46d646df66a13268311cff0bec1ebfffd85530c979eb57d8d457c368f",
+      "wordmark_sha256": "99612fe37ce9d13c732974670e4f01983a91f01a7bef451f987f8ffb5685a4eb"
+    },
+    "approval_report_sha256": "f5c107f1e182c6b6bd488f06073743d74b0777a7bdf07026a620661a645b2e42",
+    "attestation_sha256": "9e823699771a49a54045d4e8e2be07e275b72d1abab4b62d7bb987bd4ee6bfe6",
+    "brand_id": "logo-system-design",
+    "checkpoint_chain_sha256": "1baafd0026495d2be4000ddccf06ebd5a476928034a83a4e58b6cec5aa7b8bf7",
+    "checkpoint_history_sha256": "03657b3eae1ac2ca5d591ce180dc708569b866f345cf20a05c7cb21847f2b184",
+    "checkpoint_session_id_sha256": "47b3938183c3ff64ce79811d541d5da6d64a5d947254d2f7fee6c7852b6c7152",
+    "confirmation": {
+      "confirmed_at": "2026-07-14T03:49:41Z",
+      "source": "user-message"
+    },
+    "confirmed_by_user": true,
+    "displayed_at": "2026-07-14T03:47:02.470167+00:00",
+    "master_locked_checkpoint_sha256": "38d937d3960e3ac8450574375fead1d1e47cc48ea065ed7c400cbc351624d946",
+    "primary_colors": [
+      "#6E4CFF",
+      "#FF6B35"
+    ],
+    "route": "new-brand",
+    "routing_audit": {
+      "assurance": "self-report-contract-validated",
+      "audit_sha256": "dde02032884873a70f0685f40e9ec84d2e3ae4bd18db187973cf0e377ba967ef",
+      "checkpoint_sha256": "38d937d3960e3ac8450574375fead1d1e47cc48ea065ed7c400cbc351624d946",
+      "data_classification": "public",
+      "limitations": [
+        "This validator checks the supplied orchestrator event log or self-report and its internal counters. It does not independently observe the network and cannot prove the absence of activity omitted by the producer."
+      ],
+      "packaged_replay_proof": false,
+      "session_nonce_sha256": "acefde8fdc58fb1ee9422740acf2f8f5188e871d679dbdcffdb4ecb104147f30",
+      "source_kind": "self-report",
+      "status": "valid",
+      "verification_scope": "construction-time-only"
+    },
+    "schema_version": 1,
+    "session_scope": {
+      "session_id_sha256": "47b3938183c3ff64ce79811d541d5da6d64a5d947254d2f7fee6c7852b6c7152",
+      "shared_project_state_allowed": false,
+      "storage": "conversation-context"
+    },
+    "symbol_sha256": "325fc4d46d646df66a13268311cff0bec1ebfffd85530c979eb57d8d457c368f",
+    "wordmark_sha256": "99612fe37ce9d13c732974670e4f01983a91f01a7bef451f987f8ffb5685a4eb"
+  },
+  "package_root": "logo-system-design-brand-identity-system",
+  "palette": {
+    "accent": "#FF6B35",
+    "dark": "#12091E",
+    "ink": "#12091E",
+    "light": "#F8F4FF",
+    "primary": [
+      "#6E4CFF",
+      "#FF6B35"
+    ]
+  },
+  "production_policy": {
+    "color_authority": "masters-authoritative",
+    "declared_primary_verified": true,
+    "master_paints": {
+      "symbol": [
+        "#665A9F",
+        "#A99BEA",
+        "#FF6B35"
+      ],
+      "wordmark": [
+        "#6E4CFF",
+        "#FF6B35"
+      ]
+    },
+    "policy_version": "outline-only/masters-authoritative-v1",
+    "primary_role_authority": "user-approved-master-lock-attestation",
+    "svg_text_policy": "outline-only"
+  },
+  "profile": {
+    "contract_sha256": "16d84d0be2074a62d7fe97f04ee471f14bcb8789d1a1a96c9fa8606a04a71ca5",
+    "id": "standard-v1",
+    "requested": "standard-v1",
+    "resolved": {
+      "app_icon_shapes": [
+        "rounded",
+        "square",
+        "circle"
+      ],
+      "app_icon_sizes": [
+        16,
+        24,
+        32,
+        48,
+        64,
+        128,
+        256,
+        512,
+        1024
+      ],
+      "atlas_height": 1200,
+      "atlas_pages": 9,
+      "atlas_sections": [
+        "cover",
+        "logo-family",
+        "construction",
+        "color",
+        "layout",
+        "app-icons",
+        "typography",
+        "usage",
+        "delivery"
+      ],
+      "atlas_width": 1920,
+      "favicon_sizes": [
+        16,
+        32,
+        48,
+        64
+      ],
+      "lockup_sizes": [
+        512,
+        1024,
+        2048
+      ],
+      "symbol_sizes": [
+        16,
+        20,
+        24,
+        32,
+        48,
+        64,
+        96,
+        128,
+        256,
+        512,
+        1024
+      ]
+    }
+  },
+  "provenance": {
+    "author": "Shy",
+    "skill": "logo-system-design",
+    "version": "1.1.0"
+  },
+  "render_contract": {
+    "display_name": "logo-system-design",
+    "font": {
+      "file": "NotoSans-Regular.ttf",
+      "glyph_smoke_sha256": "71c7eb5dc1f2166cffc40b63948b7ebd037bcdaf57c3dfbfcfbba454b794c76d",
+      "sha256": "2ddeaed07f6483f7831b23faa32cf85a04c3406eb4bb2925530894805a05d4fb"
+    },
+    "locale_contract_sha256": "2b49f471bf71296cd6639f78fe6b49d259f8eb44a81c25b0ed318212a1f702ac",
+    "palette_sha256": "0307603a58cc1cdfd9d35673f017d69cf31a6ef00dcc1f718390b1df1d6df668",
+    "positioning": "An open-source Codex Skill for interview-led, user-gated and independently verified brand identity delivery.",
+    "profile_id": "standard-v1",
+    "renderer": {
+      "components_sha256": "edfd78ee83f22e33b89066ef6435a0352ed3303fd2026244340187de95696f7b",
+      "implementation": "sips",
+      "implementation_sha256": "e893abb712ee4799b10f4756943d9310229ddbaebea752ca9cd39a58240edcdf",
+      "name": "sips",
+      "trust_boundary": "hash-bound-executable",
+      "version": "sips-316"
+    },
+    "schema_version": 1,
+    "tagline": "From ambiguity to a verified brand system",
+    "visible_credit": true
+  },
+  "schema_version": 2,
+  "source_masters": {
+    "symbol": {
+      "path": "master-svg/logo-system-design-symbol-production-master.svg",
+      "sha256": "325fc4d46d646df66a13268311cff0bec1ebfffd85530c979eb57d8d457c368f"
+    },
+    "wordmark": {
+      "path": "master-svg/logo-system-design-wordmark-production-master.svg",
+      "sha256": "99612fe37ce9d13c732974670e4f01983a91f01a7bef451f987f8ffb5685a4eb"
+    }
+  },
+  "toolchain": {
+    "builder_sha256": "820fa98c043cefb39525ce12d631dc8016bf68c99306858849d0ffc3bf2240f9",
+    "compatibility_matrix_sha256": "6504187c782c29db405c1ba3822c3296a3a358ed662a7de816a8139a6305e91c",
+    "config_sha256": "a034e3ad7b428e74589766d4da8e30c05962c3a74dd5292ec2ddbddd14159164",
+    "derivation_verifier_sha256": "df0acf3d1ae56bb0c14bf5b8d843a8f037c9d73ab08cd66a934a547f624b5803",
+    "font": {
+      "file": "NotoSans-Regular.ttf",
+      "glyph_smoke_sha256": "71c7eb5dc1f2166cffc40b63948b7ebd037bcdaf57c3dfbfcfbba454b794c76d",
+      "sha256": "2ddeaed07f6483f7831b23faa32cf85a04c3406eb4bb2925530894805a05d4fb"
+    },
+    "jsonschema": "4.26.0",
+    "locale_contract_sha256": "2b49f471bf71296cd6639f78fe6b49d259f8eb44a81c25b0ed318212a1f702ac",
+    "locale_registry_sha256": "fe6085037eb29e7d35847d72b65f3095e23f2c0577e91ece3c587fba5bdc7c2c",
+    "locale_sha256": "2b326ddcc19eda5be475003f6b2d1dbd781f03e067374176ede2cb1b56841970",
+    "machine": "arm64",
+    "package_verifier_sha256": "2527ee165c2b2ff8ff47b26a7975a143b4176365f588f50259df97933a900fde",
+    "pdf_renderer": {
+      "file": "pdftoppm",
+      "sha256": "23cfa13bea9fb2501744b62b738f91732588157a0569dd15fc4cc4aa93055ba0",
+      "trust_boundary": "hash-bound-executable",
+      "version": "pdftoppm version 26.04.0"
+    },
+    "pillow": "12.3.0",
+    "platform": "macOS-26.2-arm64-arm-64bit",
+    "profile_sha256": "16d84d0be2074a62d7fe97f04ee471f14bcb8789d1a1a96c9fa8606a04a71ca5",
+    "pypdf": "6.14.2",
+    "python": "3.12.13",
+    "renderer": {
+      "components_sha256": "edfd78ee83f22e33b89066ef6435a0352ed3303fd2026244340187de95696f7b",
+      "implementation": "sips",
+      "implementation_sha256": "e893abb712ee4799b10f4756943d9310229ddbaebea752ca9cd39a58240edcdf",
+      "name": "sips",
+      "trust_boundary": "hash-bound-executable",
+      "version": "sips-316"
+    },
+    "reportlab": "4.5.1",
+    "svg_policy_sha256": "236056f269e90b6c6a0e06a2dc567d52ea6338659d2be2192397608e53e2f920",
+    "zlib": "1.2.12"
+  },
+  "typography": {
+    "family": "Custom Forge Glyph + outlined Noto Sans Bold wordmark",
+    "license": "Wordmark outlines are derived from Noto Sans Bold under the SIL Open Font License 1.1; no font binary is embedded in the master SVG. The Forge Glyph is original artwork produced by logo-system-design."
+  },
+  "zip_contract": {
+    "manifest_member": "brand-asset-manifest.json",
+    "member_order": "posix-path-ascending",
+    "self_hash_excluded": true,
+    "timestamp": "1980-01-01T00:00:00Z",
+    "zip_hash_excluded": true
+  }
+}

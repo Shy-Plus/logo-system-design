@@ -1,0 +1,74 @@
+{
+  "locale": "en-US",
+  "contract_id": "en-US-v1",
+  "system_name": "Brand Identity System",
+  "package_root_suffix": "brand-identity-system",
+  "footer_credit": "Logo System Design by Shy",
+  "file_names": {
+    "master": "master-svg", "vector": "vector-variants", "png": "png-assets", "atlas": "guideline-atlas", "approval_evidence": "approval-evidence",
+    "symbol": "symbol", "wordmark": "wordmark", "horizontal": "horizontal-lockup", "vertical": "vertical-lockup",
+    "app": "app-icons", "system": "system-icons", "social": "social-media", "color": "color", "black": "black", "white": "white",
+    "manifest": "brand-asset-manifest.json", "guide": "{{brand_name}}-brand-integration-guide.md", "report": "build-report.json",
+    "contact": "{{brand_name}}-brand-atlas-overview.png", "pdf": "{{brand_name}}-brand-guidelines.pdf",
+    "zip": "{{brand_name}}-brand-identity-package.zip", "system_title": "brand-identity-system",
+    "approval_board": "{{brand_name}}-master-approval-board.png", "approval_report": "{{brand_name}}-master-approval-report.json",
+    "checkpoint_proof": "{{brand_name}}-session-checkpoint-proof.json"
+  },
+  "shape_names": {"rounded": "rounded", "square": "square", "circle": "circle"},
+  "variant_names": {"transparent-dark": "transparent-dark", "transparent-light": "transparent-light", "dark-background": "dark-background", "light-background": "light-background"},
+  "asset_tokens": {"master_suffix": "production-master", "tray_template": "tray-monochrome-template", "favicon": "favicon", "social_avatar": "social-avatar"},
+  "svg_titles": {"symbol": "symbol", "wordmark": "wordmark", "horizontal": "horizontal lockup", "vertical": "vertical lockup"},
+  "defaults": {"font_family": "User-provided wordmark SVG", "font_license": "Unknown; confirm before commercial use"},
+  "default_positioning": "A brand identity system shaped by strategy, explicit approval, and deterministic production.",
+  "page_titles": ["Brand Identity System", "Locked Masters", "Construction, Clear Space & Minimum Size", "Color & Monochrome", "Lockups & Backgrounds", "Applications & Small Sizes", "Wordmark, Typography & Voice", "Correct & Incorrect Use", "Delivery Structure & Integration"],
+  "page_subtitles": ["From locked masters to complete application assets", "Locked symbol and wordmark SVG masters define one source-of-truth set", "Grids explain relationships but never replace optical judgment", "Color serves the brand promise rather than substituting for strategy", "Horizontal, vertical, light, dark and monochrome variants", "Dedicated exports for apps, tray, favicon and social avatars", "Record licensing; the outlined wordmark SVG is the production source", "Protect proportion, color, clear space and master lineage", "Explicit file mappings without modifying product code"],
+  "labels": {
+    "symbol": "Symbol",
+    "wordmark": "Wordmark",
+    "horizontal": "Horizontal lockup",
+    "minimum_size": "Minimum size",
+    "primary_color": "Primary",
+    "dark_color": "Dark",
+    "light_color": "Light",
+    "ink_color": "Ink",
+    "package": "Brand package",
+    "integration": "Recommended integration",
+    "typography_source": "Typography / wordmark source",
+    "license_record": "License record"
+  },
+  "usage_rules": [
+    ["check", "Use production SVG/PNG assets, never screenshots from concept boards"],
+    ["check", "Choose the correct version for light or dark backgrounds"],
+    ["check", "Use the dedicated symbol export at small sizes"],
+    ["cross", "Do not stretch, skew, outline, or recolor the mark"],
+    ["cross", "Do not alter symbol-to-wordmark proportions"],
+    ["cross", "Do not bypass font, licensing, or trademark risk records"]
+  ],
+  "integration_labels": {
+    "app": "App",
+    "tray": "Tray",
+    "favicon": "Favicon",
+    "header": "Header",
+    "brand_page": "Brand page",
+    "print": "Print",
+    "rounded_icon": "rounded icon",
+    "monochrome_template": "monochrome template",
+    "horizontal_lockup": "horizontal lockup",
+    "vertical_lockup": "vertical lockup",
+    "svg_master": "SVG master"
+  },
+  "pdf": {
+    "title_suffix": "Brand Identity System",
+    "subject": "Production-ready brand identity guidelines"
+  },
+  "approval_board": {
+    "title": "EXACT SVG MASTER APPROVAL",
+    "explanation": "Rendered locally from the production SVG files; this is not an image-generation interpretation.",
+    "symbol": "SYMBOL.SVG",
+    "wordmark": "WORDMARK.SVG",
+    "palette": "LOCKED PRIMARY PALETTE",
+    "symbol_hash_label": "symbol",
+    "wordmark_hash_label": "wordmark"
+  },
+  "integration_guide_template": "# {{brand_name}} brand asset integration guide\n\n> Profile: {{profile}} · Locale: {{locale}}\n\n## Scope\n\nThis guide maps product scenarios to approved assets. It does not modify product code, existing icons, application names, or UI.\n\n## Recommended mapping\n\n| Scenario | Asset | Notes |\n|---|---|---|\n| App icon | {{app_icon_1024}} | Convert to ICNS/ICO during platform packaging; preserve the safe area |\n| macOS tray | {{tray_icon}} | Use the monochrome template, not the color app icon |\n| Website favicon | {{favicon_32}} | Available sizes: {{favicon_sizes}} px |\n| Web/app header | {{horizontal_lockup}} | Use the dark-word version on light backgrounds and white on dark backgrounds |\n| Launch/brand page | {{vertical_lockup}} | Preserve the minimum clear space |\n| Social avatar | {{social_avatar}} | Preview circular crops and avoid adding another border |\n| Print and large sizes | {{vector_master}} | Prefer SVG; never enlarge a small PNG |\n\n## Palette\n\n{{palette_notes}}\n\n## Typography and licensing\n\n{{font_notes}}\n\n## Do not\n\n- Do not stretch, skew, outline, or recolor;\n- Do not crop away part of a lockup;\n- Do not place the color mark on low-contrast or complex imagery;\n- Do not extract a logo from a concept board;\n- Do not bypass the product's own icon build and signing workflow.\n\n{{visible_credits}}\n"
+}

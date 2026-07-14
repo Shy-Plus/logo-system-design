@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "status": "ok",
+  "package": "brand-package",
+  "assets": 132,
+  "svg_assets": 14,
+  "png_assets": 113,
+  "atlas_pages": 9,
+  "pdf_pages": 9,
+  "pdf_rendered_pages": 9,
+  "pdf_page_max_rms_error": 10.220800720154518,
+  "zip_members": 133,
+  "manifest_sha256": "35418e3551ce0e8cedadf5c5ec2846bf0932d73dfe67b7c0f973e90cca04216e",
+  "pdf_sha256": "c5daf6c7fbe2edaeb522989333e55bdf845a04958e647aa698df78c35bd93104",
+  "zip_sha256": "ee1a701cc4cbf7ab754caf47eaac7c293c1a2d2ca1257861aaad9f0366fa7aeb",
+  "derivation_verification": {
+    "approval_board_replayed": true,
+    "checkpoint_snapshots": 12,
+    "replayed_assets": 125
+  },
+  "script_scope": {
+    "project_state_used": false,
+    "session_checkpoint_read": true,
+    "undeclared_writes": false
+  },
+  "verification_snapshot": {
+    "assurance": "private-nofollow-stable-copy",
+    "source_reopened_after_snapshot": false
+  },
+  "visual_verdict": "docs/final-visual-verdict.json"
+}

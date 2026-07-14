@@ -1,0 +1,138 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://shy.local/logo-system-design/routing-audit-schema.json",
+  "title": "Logo System Design Routing Audit",
+  "description": "A session-scoped orchestrator event log or self-report. Schema validity does not independently prove that unrecorded external activity did not occur.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "checkpoint_sha256",
+    "session_nonce",
+    "source",
+    "session",
+    "data_classification",
+    "routing_policy",
+    "counters",
+    "events",
+    "assertions"
+  ],
+  "properties": {
+    "schema_version": {"const": 1},
+    "checkpoint_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "session_nonce": {"type": "string", "minLength": 16, "maxLength": 128, "pattern": "^[A-Za-z0-9._-]+$"},
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "generated_at", "sequence_complete"],
+      "properties": {
+        "kind": {"enum": ["orchestrator-event-log", "self-report"]},
+        "generated_at": {"type": "string", "format": "date-time"},
+        "sequence_complete": {
+          "type": "boolean",
+          "description": "An assertion by the producer that the supplied sequence covers the declared session scope."
+        },
+        "producer": {"type": "string", "minLength": 1, "maxLength": 200}
+      }
+    },
+    "session": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "started_at", "ended_at"],
+      "properties": {
+        "id": {"type": "string", "minLength": 1, "maxLength": 200},
+        "started_at": {"type": "string", "format": "date-time"},
+        "ended_at": {"type": "string", "format": "date-time"}
+      }
+    },
+    "data_classification": {"enum": ["public", "sanitized", "local-only"]},
+    "routing_policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mode", "allowed_external_routes", "denied_external_routes"],
+      "properties": {
+        "mode": {"enum": ["deny-by-default", "allowlist"]},
+        "allowed_external_routes": {
+          "type": "array",
+          "items": {"type": "string", "minLength": 1},
+          "uniqueItems": true
+        },
+        "denied_external_routes": {
+          "type": "array",
+          "items": {"type": "string", "minLength": 1},
+          "uniqueItems": true
+        }
+      }
+    },
+    "counters": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["external_events", "external_dispatches", "denied_external_attempts"],
+      "properties": {
+        "external_events": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Events whose boundary is external and whose dispatch_status is dispatched."
+        },
+        "external_dispatches": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "External dispatched events with action=dispatch."
+        },
+        "denied_external_attempts": {"type": "integer", "minimum": 0}
+      }
+    },
+    "events": {
+      "type": "array",
+      "maxItems": 10000,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["timestamp", "action", "route", "boundary", "decision", "dispatch_status"],
+        "properties": {
+          "timestamp": {"type": "string", "format": "date-time"},
+          "action": {"enum": ["inspect", "read", "write", "dispatch", "render", "generate", "review"]},
+          "route": {"type": "string", "minLength": 1, "maxLength": 500},
+          "boundary": {"enum": ["local", "external"]},
+          "decision": {"enum": ["allowed", "denied"]},
+          "dispatch_status": {"enum": ["not-dispatched", "dispatched"]},
+          "data_categories": {
+            "type": "array",
+            "items": {"type": "string", "minLength": 1, "maxLength": 100},
+            "uniqueItems": true
+          },
+          "payload_classification": {"enum": ["public", "sanitized"]},
+          "sanitization_proof_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "boundary": {"const": "external"},
+                "dispatch_status": {"const": "dispatched"}
+              },
+              "required": ["boundary", "dispatch_status"]
+            },
+            "then": {"required": ["data_categories", "payload_classification"]}
+          },
+          {
+            "if": {
+              "properties": {"payload_classification": {"const": "sanitized"}},
+              "required": ["payload_classification"]
+            },
+            "then": {"required": ["sanitization_proof_sha256"]}
+          }
+        ]
+      }
+    },
+    "assertions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["brand_data_sent_external", "project_state_used"],
+      "properties": {
+        "brand_data_sent_external": {"type": "boolean"},
+        "project_state_used": {"type": "boolean"}
+      }
+    }
+  }
+}

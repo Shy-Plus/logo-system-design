@@ -1,0 +1,206 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://logo-system-design.local/schemas/brand-project.schema.json",
+  "title": "Logo System Design Brand Project",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "brand", "masters", "palette", "typography", "design_record"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "profile": {"enum": ["standard-v1", "compact", "compact-v1", "digital-product", "digital-product-v1", "extended", "extended-v1"]},
+    "brand": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "display_name"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,63}$"},
+        "display_name": {"type": "string", "minLength": 1, "maxLength": 60},
+        "language": {"type": "string", "minLength": 2},
+        "tagline": {"type": "string", "maxLength": 100},
+        "positioning": {"type": "string", "maxLength": 240}
+      }
+    },
+    "masters": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["symbol", "wordmark"],
+      "properties": {"symbol": {"type": "string", "minLength": 1}, "wordmark": {"type": "string", "minLength": 1}}
+    },
+    "palette": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["primary"],
+      "properties": {
+        "primary": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/color"}},
+        "dark": {"$ref": "#/$defs/color"}, "light": {"$ref": "#/$defs/color"},
+        "ink": {"$ref": "#/$defs/color"}, "accent": {"$ref": "#/$defs/color"}
+      }
+    },
+    "typography": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "family": {"type": "string", "minLength": 1}, "license": {"type": "string", "minLength": 1},
+        "body_font": {"type": "string", "minLength": 1}
+      }
+    },
+    "production": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "svg_text_policy": {"const": "outline-only"},
+        "color_authority": {"const": "masters-authoritative"}
+      }
+    },
+    "credits": {
+      "type": "object", "additionalProperties": false,
+      "properties": {"visible": {"type": "boolean"}}
+    },
+    "design_record": {
+      "type": "object", "additionalProperties": false,
+      "required": ["route", "strategy_summary", "directions", "selected_direction_id", "approval"],
+      "properties": {
+        "route": {"enum": ["new-brand", "rebrand", "existing-approved-master"]},
+        "strategy_summary": {"type": "string", "minLength": 1},
+        "directions": {"type": "array", "items": {"$ref": "#/$defs/direction"}},
+        "selected_direction_id": {"type": ["string", "null"]},
+        "direction_decision": {
+          "oneOf": [
+            {"$ref": "#/$defs/directionDecision"},
+            {"type": "null"}
+          ]
+        },
+        "derivation_history": {"type": "array", "items": {"$ref": "#/$defs/derivationRecord"}},
+        "approval": {"$ref": "#/$defs/approval"}
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"route": {"enum": ["new-brand", "rebrand"]}}, "required": ["route"]},
+          "then": {
+            "required": ["direction_decision", "derivation_history"],
+            "properties": {
+              "directions": {
+                "minItems": 3,
+                "maxItems": 3,
+                "prefixItems": [
+                  {"allOf": [{"$ref": "#/$defs/direction"}, {"properties": {"id": {"const": "A"}}}]},
+                  {"allOf": [{"$ref": "#/$defs/direction"}, {"properties": {"id": {"const": "B"}}}]},
+                  {"allOf": [{"$ref": "#/$defs/direction"}, {"properties": {"id": {"const": "C"}}}]}
+                ],
+                "items": false
+              },
+              "selected_direction_id": {"enum": ["A", "B", "C"]},
+              "direction_decision": {"$ref": "#/$defs/directionDecision"},
+              "approval": {"properties": {"status": {"const": "approved"}}}
+            }
+          }
+        },
+        {
+          "if": {"properties": {"route": {"const": "existing-approved-master"}}, "required": ["route"]},
+          "then": {
+            "properties": {
+              "directions": {"maxItems": 0},
+              "selected_direction_id": {"type": "null"},
+              "direction_decision": {"type": "null"},
+              "derivation_history": {"maxItems": 0},
+              "approval": {"properties": {"status": {"const": "imported-approved-master"}}}
+            }
+          }
+        }
+      ]
+    }
+  },
+  "$defs": {
+    "color": {"type": "string", "pattern": "^#[0-9A-Fa-f]{6}$"},
+    "hash": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "direction": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "strategy", "proposition", "metaphor", "construction_methods", "tradeoffs", "similarity_risk", "score", "prompt_sha256", "concept_board_sha256"],
+      "properties": {
+        "id": {"enum": ["A", "B", "C"]},
+        "strategy": {"type": "string", "minLength": 1},
+        "proposition": {"type": "string", "minLength": 1},
+        "metaphor": {"type": "string", "minLength": 1},
+        "construction_methods": {"type": "array", "minItems": 1, "maxItems": 2, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+        "tradeoffs": {"type": "string", "minLength": 1},
+        "similarity_risk": {"type": "string", "minLength": 1},
+        "score": {"type": "number", "minimum": 1, "maximum": 5},
+        "prompt_sha256": {"$ref": "#/$defs/hash"},
+        "concept_board_sha256": {"$ref": "#/$defs/hash"},
+        "source_directions": {"type": "array", "minItems": 2, "maxItems": 3, "uniqueItems": true, "items": {"$ref": "#/$defs/directionRef"}},
+        "derived_from": {"type": "string", "minLength": 1}
+      },
+      "dependentRequired": {
+        "source_directions": ["derived_from"],
+        "derived_from": ["source_directions"]
+      }
+    },
+    "directionRef": {
+      "type": "object", "additionalProperties": false,
+      "required": ["batch_id", "direction_id"],
+      "properties": {
+        "batch_id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,63}$"},
+        "direction_id": {"enum": ["A", "B", "C"]}
+      }
+    },
+    "decisionEvidence": {
+      "type": "object", "additionalProperties": false,
+      "required": ["source", "confirmed_at", "displayed_asset_hashes"],
+      "properties": {
+        "source": {"enum": ["user-message", "structured-input"]},
+        "confirmed_at": {"type": "string", "format": "date-time"},
+        "displayed_asset_hashes": {
+          "type": "object", "additionalProperties": false,
+          "required": ["concept_board"],
+          "properties": {"concept_board": {"$ref": "#/$defs/hash"}}
+        }
+      }
+    },
+    "directionDecision": {
+      "oneOf": [
+        {
+          "type": "object", "additionalProperties": false,
+          "required": ["action", "batch_id", "source_directions", "result_direction_id", "evidence"],
+          "properties": {
+            "action": {"const": "select"},
+            "batch_id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,63}$"},
+            "source_directions": {"type": "array", "minItems": 1, "maxItems": 1, "items": {"$ref": "#/$defs/directionRef"}},
+            "result_direction_id": {"enum": ["A", "B", "C"]},
+            "evidence": {"$ref": "#/$defs/decisionEvidence"}
+          }
+        },
+        {
+          "type": "object", "additionalProperties": false,
+          "required": ["action", "batch_id", "source_directions", "result_direction_id", "derived_from", "evidence"],
+          "properties": {
+            "action": {"const": "merge"},
+            "batch_id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,63}$"},
+            "source_directions": {"type": "array", "minItems": 2, "maxItems": 3, "uniqueItems": true, "items": {"$ref": "#/$defs/directionRef"}},
+            "result_direction_id": {"enum": ["A", "B", "C"]},
+            "derived_from": {"type": "string", "minLength": 1},
+            "evidence": {"$ref": "#/$defs/decisionEvidence"}
+          }
+        }
+      ]
+    },
+    "derivationRecord": {
+      "type": "object", "additionalProperties": false,
+      "required": ["source_directions", "result_direction", "derived_from", "source", "requested_at"],
+      "properties": {
+        "source_directions": {"type": "array", "minItems": 2, "maxItems": 3, "uniqueItems": true, "items": {"$ref": "#/$defs/directionRef"}},
+        "result_direction": {"$ref": "#/$defs/directionRef"},
+        "derived_from": {"type": "string", "minLength": 1},
+        "source": {"enum": ["user-message", "structured-input"]},
+        "requested_at": {"type": "string", "format": "date-time"}
+      }
+    },
+    "approval": {
+      "type": "object", "additionalProperties": false,
+      "required": ["status", "source", "approved_at", "approval_board_sha256"],
+      "properties": {
+        "status": {"enum": ["approved", "imported-approved-master"]},
+        "source": {"enum": ["user-message", "structured-input"]}, "approved_at": {"type": "string", "format": "date-time"},
+        "approval_board_sha256": {"$ref": "#/$defs/hash"}
+      }
+    }
+  }
+}

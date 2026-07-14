@@ -1,0 +1,74 @@
+{
+  "locale": "zh-CN",
+  "contract_id": "zh-CN-v1",
+  "system_name": "品牌标识系统",
+  "package_root_suffix": "品牌标识系统",
+  "footer_credit": "Logo System Design by Shy",
+  "file_names": {
+    "master": "矢量母版", "vector": "矢量版本", "png": "独立图片", "atlas": "规范图集", "approval_evidence": "审批证据",
+    "symbol": "图形标", "wordmark": "字标", "horizontal": "横版组合", "vertical": "竖版组合",
+    "app": "应用图标", "system": "系统图标", "social": "社交媒体", "color": "主彩", "black": "纯黑", "white": "纯白",
+    "manifest": "资产清单.json", "guide": "{{brand_name}}-品牌资产接入说明.md", "report": "构建报告.json",
+    "contact": "{{brand_name}}-品牌图集总览.png", "pdf": "{{brand_name}}-品牌设计规范.pdf",
+    "zip": "{{brand_name}}-品牌标识全套文件.zip", "system_title": "品牌标识系统",
+    "approval_board": "{{brand_name}}-母版审批板.png", "approval_report": "{{brand_name}}-母版审批报告.json",
+    "checkpoint_proof": "{{brand_name}}-会话检查点证明.json"
+  },
+  "shape_names": {"rounded": "圆角", "square": "方形", "circle": "圆形"},
+  "variant_names": {"transparent-dark": "透明底深色", "transparent-light": "透明底浅色", "dark-background": "深色背景", "light-background": "浅色背景"},
+  "asset_tokens": {"master_suffix": "正式母版", "tray_template": "托盘单色模板", "favicon": "网站图标", "social_avatar": "社交头像"},
+  "svg_titles": {"symbol": "图形标", "wordmark": "字标", "horizontal": "横版组合", "vertical": "竖版组合"},
+  "defaults": {"font_family": "用户提供的字标矢量母版", "font_license": "授权状态未知，商用前必须确认"},
+  "default_positioning": "一个从策略、方向选择、明确审批到确定性生产的品牌标识系统。",
+  "page_titles": ["品牌标识系统", "锁定母版", "构造、安全空间与最小尺寸", "标准色与单色版本", "组合与背景", "应用与小尺寸矩阵", "字标、字体与语气", "正确与错误使用", "交付结构与接入映射"],
+  "page_subtitles": ["从锁定母版到完整应用资产", "锁定的图形标与字标 SVG 母版共同构成一套真源", "网格用于说明关系，不替代光学判断", "颜色服务于品牌承诺，不作为方向替代品", "横版、竖版、浅底、深底与单色版本", "App、托盘、favicon 与社交头像使用独立导出", "字体授权必须记录，字标 SVG 是正式来源", "保护比例、颜色、安全空间和来源母版", "提供明确文件路径，不直接修改产品代码"],
+  "labels": {
+    "symbol": "图形标",
+    "wordmark": "字标",
+    "horizontal": "横版组合",
+    "minimum_size": "最小尺寸",
+    "primary_color": "主色",
+    "dark_color": "深色",
+    "light_color": "浅色",
+    "ink_color": "墨色",
+    "package": "品牌包",
+    "integration": "推荐接入",
+    "typography_source": "字体/字标来源",
+    "license_record": "授权记录"
+  },
+  "usage_rules": [
+    ["check", "使用正式 SVG/PNG，不从概念图截图"],
+    ["check", "按明暗背景选择对应版本"],
+    ["check", "小尺寸使用独立导出的图形标"],
+    ["cross", "不要拉伸、倾斜、描边或任意换色"],
+    ["cross", "不要破坏图形标与字标比例"],
+    ["cross", "不要绕过字体、授权和商标风险记录"]
+  ],
+  "integration_labels": {
+    "app": "App",
+    "tray": "托盘",
+    "favicon": "favicon",
+    "header": "Header",
+    "brand_page": "品牌页",
+    "print": "打印",
+    "rounded_icon": "圆角图标",
+    "monochrome_template": "单色模板",
+    "horizontal_lockup": "横版组合",
+    "vertical_lockup": "竖版组合",
+    "svg_master": "SVG 母版"
+  },
+  "pdf": {
+    "title_suffix": "品牌标识系统",
+    "subject": "可生产的品牌标识设计规范"
+  },
+  "approval_board": {
+    "title": "精确 SVG 母版审批",
+    "explanation": "本审批板在本地直接从正式 SVG 渲染，不是图像生成的重新诠释。",
+    "symbol": "图形标 SVG",
+    "wordmark": "字标 SVG",
+    "palette": "待锁定主色",
+    "symbol_hash_label": "图形标",
+    "wordmark_hash_label": "字标"
+  },
+  "integration_guide_template": "# {{brand_name}} 品牌资产接入说明\n\n> Profile: {{profile}} · Locale: {{locale}}\n\n## 使用边界\n\n本说明只提供场景到资产文件的映射，不直接修改产品代码、现有图标、应用名称或 UI。\n\n## 推荐映射\n\n| 场景 | 推荐资产 | 注意事项 |\n|---|---|---|\n| App 主图标 | {{app_icon_1024}} | 平台打包前再转换为 ICNS/ICO；保留安全区 |\n| macOS 托盘 | {{tray_icon}} | 使用单色模板，不使用彩色 App 图标 |\n| 网站 favicon | {{favicon_32}} | 可用尺寸：{{favicon_sizes}} 像素 |\n| 网页/应用头部 | {{horizontal_lockup}} | 浅底使用深色字，深底使用白色字 |\n| 启动页/品牌页 | {{vertical_lockup}} | 保持最小安全空间 |\n| 社交头像 | {{social_avatar}} | 使用圆形裁切预览，避免二次加边框 |\n| 打印与大尺寸 | {{vector_master}} | 优先使用 SVG，不从小 PNG 放大 |\n\n## 色彩与背景\n\n{{palette_notes}}\n\n## 字体与授权\n\n{{font_notes}}\n\n## 不要做\n\n- 不拉伸、倾斜、描边或重新上色；\n- 不把组合标志裁掉图形标或字标的一部分；\n- 不在低对比度或复杂图片上直接使用主彩版本；\n- 不从概念板截图提取 Logo；\n- 不绕过产品自身的图标构建和签名流程。\n\n{{visible_credits}}\n"
+}

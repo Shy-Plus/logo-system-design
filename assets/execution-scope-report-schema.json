@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://logo-system-design.local/schemas/brand-execution-scope-report.schema.json",
+  "title": "Logo System Design Execution Scope Report",
+  "description": "The report and every evidence artifact must be stored outside all authorized and protected roots; the validator enforces this cross-field rule.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "session_scope",
+    "session_nonce",
+    "assurance",
+    "status",
+    "evidence_method",
+    "authorized_write_roots",
+    "protected_roots",
+    "observed_written_paths",
+    "evidence_artifacts",
+    "project_state_used",
+    "product_code_modified"
+  ],
+  "properties": {
+    "schema_version": {"const": 2},
+    "session_scope": {"type": "string", "minLength": 1},
+    "session_nonce": {"type": "string", "minLength": 16, "maxLength": 128, "pattern": "^[A-Za-z0-9._-]+$"},
+    "assurance": {"enum": ["baseline", "strict"]},
+    "status": {"enum": ["snapshot_consistency_validated", "self_report_validated", "degraded"]},
+    "evidence_method": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"enum": ["output-root-sandbox", "isolated-workspace", "before-after-snapshot", "trusted-tool-audit"]},
+      "uniqueItems": true
+    },
+    "authorized_write_roots": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"type": "string", "minLength": 1},
+      "uniqueItems": true
+    },
+    "protected_roots": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"type": "string", "minLength": 1},
+      "uniqueItems": true
+    },
+    "observed_written_paths": {
+      "description": "Legacy field name. With before/after snapshots it means paths whose persistent final state changed; transient writes that were later deleted are not observed.",
+      "type": "array",
+      "items": {"type": "string", "minLength": 1},
+      "uniqueItems": true
+    },
+    "evidence_artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["kind", "path", "sha256"],
+        "properties": {
+          "kind": {"enum": ["before-snapshot", "after-snapshot", "isolated-workspace-record", "trusted-tool-audit"]},
+          "path": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Must resolve outside every authorized_write_roots and protected_roots entry."
+          },
+          "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+        }
+      }
+    },
+    "project_state_used": {"const": false},
+    "product_code_modified": {"const": false},
+    "notes": {"type": "array", "items": {"type": "string"}}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"assurance": {"const": "baseline"}}, "required": ["assurance"]},
+      "then": {
+        "properties": {
+          "status": {"enum": ["self_report_validated", "degraded"]}
+        }
+      }
+    },
+    {
+      "if": {"properties": {"status": {"const": "snapshot_consistency_validated"}}, "required": ["status"]},
+      "then": {
+        "properties": {
+          "assurance": {"const": "strict"},
+          "evidence_method": {"contains": {"const": "before-after-snapshot"}},
+          "evidence_artifacts": {
+            "minItems": 2,
+            "allOf": [
+              {"contains": {"type": "object", "properties": {"kind": {"const": "before-snapshot"}}, "required": ["kind"]}},
+              {"contains": {"type": "object", "properties": {"kind": {"const": "after-snapshot"}}, "required": ["kind"]}}
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "trusted_contracts": {
+    "en-US-v1": {
+      "locale": "en-US",
+      "pack_sha256": "2b326ddcc19eda5be475003f6b2d1dbd781f03e067374176ede2cb1b56841970",
+      "contract_sha256": "2b49f471bf71296cd6639f78fe6b49d259f8eb44a81c25b0ed318212a1f702ac"
+    },
+    "zh-CN-v1": {
+      "locale": "zh-CN",
+      "pack_sha256": "d32a7853e82d518db585c4b75baef10385592436eec3fe79fbf0ba10b303c716",
+      "contract_sha256": "93cc223d765fc3e7967e0082313f9ddbc97914763e8400610dc851831c7d453b"
+    }
+  }
+}

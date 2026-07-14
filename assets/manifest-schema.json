@@ -1,0 +1,596 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://logo-system-design.local/schemas/brand-asset-manifest.schema.json",
+  "title": "Logo System Design Asset Manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "brand",
+    "package_root",
+    "profile",
+    "locale",
+    "source_masters",
+    "palette",
+    "typography",
+    "render_contract",
+    "production_policy",
+    "design_record",
+    "master_lock_attestation",
+    "provenance",
+    "credits",
+    "toolchain",
+    "assets",
+    "zip_contract"
+  ],
+  "properties": {
+    "schema_version": {"const": 2},
+    "brand": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "display_name", "language"],
+      "properties": {
+        "id": {"type": "string", "minLength": 1},
+        "display_name": {"type": "string", "minLength": 1},
+        "language": {"type": "string", "minLength": 2}
+      }
+    },
+    "package_root": {"type": "string", "minLength": 1, "pattern": "^[^/\\\\\\u0000]+$"},
+    "profile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["requested", "id", "contract_sha256", "resolved"],
+      "properties": {
+        "requested": {"enum": ["standard-v1", "compact", "compact-v1", "digital-product", "digital-product-v1", "extended", "extended-v1"]},
+        "id": {"enum": ["standard-v1", "compact-v1", "digital-product-v1", "extended-v1"]},
+        "contract_sha256": {"$ref": "#/$defs/hash"},
+        "resolved": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["symbol_sizes", "app_icon_sizes", "lockup_sizes", "app_icon_shapes", "favicon_sizes", "atlas_sections", "atlas_pages", "atlas_width", "atlas_height"],
+          "properties": {
+            "symbol_sizes": {"$ref": "#/$defs/positiveIntegers"},
+            "app_icon_sizes": {"$ref": "#/$defs/positiveIntegers"},
+            "lockup_sizes": {"$ref": "#/$defs/positiveIntegers"},
+            "app_icon_shapes": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+            "favicon_sizes": {"$ref": "#/$defs/positiveIntegers"},
+            "atlas_sections": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 9,
+              "uniqueItems": true,
+              "items": {"enum": ["cover", "logo-family", "construction", "color", "layout", "app-icons", "typography", "usage", "delivery"]}
+            },
+            "atlas_pages": {"type": "integer", "minimum": 1},
+            "atlas_width": {"type": "integer", "minimum": 1},
+            "atlas_height": {"type": "integer", "minimum": 1}
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"id": {"const": "standard-v1"}}, "required": ["id"]},
+          "then": {"properties": {"contract_sha256": {"const": "16d84d0be2074a62d7fe97f04ee471f14bcb8789d1a1a96c9fa8606a04a71ca5"}}}
+        },
+        {
+          "if": {"properties": {"id": {"const": "compact-v1"}}, "required": ["id"]},
+          "then": {"properties": {"contract_sha256": {"const": "6b8b52636707ae4b0aaa88beabb815082f74e11018e4d125de851ca44d24888d"}}}
+        },
+        {
+          "if": {"properties": {"id": {"const": "digital-product-v1"}}, "required": ["id"]},
+          "then": {"properties": {"contract_sha256": {"const": "815fd9c37dd02ef04679f9283bfa218d8dafb703bec1293ed286f2bef48d80f0"}}}
+        },
+        {
+          "if": {"properties": {"id": {"const": "extended-v1"}}, "required": ["id"]},
+          "then": {"properties": {"contract_sha256": {"const": "76ef89e5723d5b410dfb64cad2f3d1792a9b43a5ac5ea60ea0053c076376e2de"}}}
+        }
+      ]
+    },
+    "locale": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["requested", "resolved", "fallback_used", "pack_sha256", "contract_id", "contract_sha256", "resolved_contract"],
+      "properties": {
+        "requested": {"type": "string", "minLength": 2},
+        "resolved": {"enum": ["zh-CN", "en-US"]},
+        "fallback_used": {"type": "boolean"},
+        "pack_sha256": {"$ref": "#/$defs/hash"},
+        "contract_id": {"enum": ["zh-CN-v1", "en-US-v1"]},
+        "contract_sha256": {"$ref": "#/$defs/hash"},
+        "resolved_contract": {"type": "object", "minProperties": 1}
+      }
+    },
+    "source_masters": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["symbol", "wordmark"],
+      "properties": {
+        "symbol": {"$ref": "#/$defs/master"},
+        "wordmark": {"$ref": "#/$defs/master"}
+      }
+    },
+    "palette": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["primary", "dark", "light", "ink", "accent"],
+      "properties": {
+        "primary": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/color"}},
+        "dark": {"$ref": "#/$defs/color"},
+        "light": {"$ref": "#/$defs/color"},
+        "ink": {"$ref": "#/$defs/color"},
+        "accent": {"$ref": "#/$defs/color"}
+      }
+    },
+    "typography": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["family", "license"],
+      "properties": {
+        "family": {"type": "string", "minLength": 1},
+        "license": {"type": "string", "minLength": 1}
+      }
+    },
+    "render_contract": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schema_version", "display_name", "tagline", "positioning", "profile_id", "locale_contract_sha256", "palette_sha256", "font", "renderer", "visible_credit"],
+      "properties": {
+        "schema_version": {"const": 1},
+        "display_name": {"type": "string", "minLength": 1},
+        "tagline": {"type": "string"},
+        "positioning": {"type": "string"},
+        "profile_id": {"enum": ["standard-v1", "compact-v1", "digital-product-v1", "extended-v1"]},
+        "locale_contract_sha256": {"$ref": "#/$defs/hash"},
+        "palette_sha256": {"$ref": "#/$defs/hash"},
+        "font": {"$ref": "#/$defs/fontSignature"},
+        "renderer": {"$ref": "#/$defs/rendererSignature"},
+        "visible_credit": {"type": "boolean"}
+      }
+    },
+    "production_policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["policy_version", "svg_text_policy", "color_authority", "master_paints", "declared_primary_verified", "primary_role_authority"],
+      "properties": {
+        "policy_version": {"type": "string", "minLength": 1},
+        "svg_text_policy": {"const": "outline-only"},
+        "color_authority": {"const": "masters-authoritative"},
+        "master_paints": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["symbol", "wordmark"],
+          "properties": {
+            "symbol": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/color"}},
+            "wordmark": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/color"}}
+          }
+        },
+        "declared_primary_verified": {"const": true},
+        "primary_role_authority": {"const": "user-approved-master-lock-attestation"}
+      }
+    },
+    "design_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["route", "strategy_summary", "directions", "selected_direction_id", "direction_decision", "derivation_history", "approval", "lock"],
+      "properties": {
+        "route": {"enum": ["new-brand", "rebrand", "existing-approved-master"]},
+        "strategy_summary": {"type": "string", "minLength": 1},
+        "directions": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/direction"}
+        },
+        "selected_direction_id": {"type": ["string", "null"], "minLength": 1},
+        "direction_decision": {
+          "oneOf": [
+            {"$ref": "#/$defs/directionDecision"},
+            {"type": "null"}
+          ]
+        },
+        "derivation_history": {"type": "array", "items": {"$ref": "#/$defs/derivationRecord"}},
+        "approval": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["status", "source", "approved_at", "approval_board_sha256"],
+          "properties": {
+            "status": {"enum": ["approved", "imported-approved-master"]},
+            "source": {"enum": ["user-message", "structured-input"]},
+            "approved_at": {"type": "string", "format": "date-time"},
+            "approval_board_sha256": {"$ref": "#/$defs/hash"}
+          }
+        },
+        "lock": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["symbol_sha256", "wordmark_sha256", "palette_sha256", "combined_sha256"],
+          "properties": {
+            "symbol_sha256": {"$ref": "#/$defs/hash"},
+            "wordmark_sha256": {"$ref": "#/$defs/hash"},
+            "palette_sha256": {"$ref": "#/$defs/hash"},
+            "combined_sha256": {"$ref": "#/$defs/hash"}
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"route": {"enum": ["new-brand", "rebrand"]}}, "required": ["route"]},
+          "then": {
+            "properties": {
+              "directions": {
+                "minItems": 3,
+                "maxItems": 3,
+                "prefixItems": [
+                  {"allOf": [{"$ref": "#/$defs/direction"}, {"properties": {"id": {"const": "A"}}}]},
+                  {"allOf": [{"$ref": "#/$defs/direction"}, {"properties": {"id": {"const": "B"}}}]},
+                  {"allOf": [{"$ref": "#/$defs/direction"}, {"properties": {"id": {"const": "C"}}}]}
+                ],
+                "items": false
+              },
+              "selected_direction_id": {"enum": ["A", "B", "C"]},
+              "direction_decision": {"$ref": "#/$defs/directionDecision"},
+              "approval": {"required": ["approval_board_sha256"], "properties": {"status": {"const": "approved"}}}
+            }
+          }
+        },
+        {
+          "if": {"properties": {"route": {"const": "existing-approved-master"}}, "required": ["route"]},
+          "then": {
+            "properties": {
+              "directions": {"maxItems": 0},
+              "selected_direction_id": {"type": "null"},
+              "direction_decision": {"type": "null"},
+              "derivation_history": {"maxItems": 0},
+              "approval": {"properties": {"status": {"const": "imported-approved-master"}}}
+            }
+          }
+        }
+      ]
+    },
+    "master_lock_attestation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "attestation_sha256",
+        "session_scope",
+        "brand_id",
+        "route",
+        "symbol_sha256",
+        "wordmark_sha256",
+        "approval_board_sha256",
+        "approval_report_sha256",
+        "master_locked_checkpoint_sha256",
+        "checkpoint_chain_sha256",
+        "checkpoint_session_id_sha256",
+        "checkpoint_history_sha256",
+        "routing_audit",
+        "displayed_at",
+        "approval_report",
+        "primary_colors",
+        "confirmation",
+        "confirmed_by_user"
+        ,"approval_assurance"
+      ],
+      "properties": {
+        "schema_version": {"const": 1},
+        "attestation_sha256": {"$ref": "#/$defs/hash"},
+        "session_scope": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["storage", "shared_project_state_allowed", "session_id_sha256"],
+          "properties": {
+            "storage": {"enum": ["codex-task", "codex-thread-goal", "conversation-context"]},
+            "shared_project_state_allowed": {"const": false},
+            "session_id_sha256": {"$ref": "#/$defs/hash"}
+          }
+        },
+        "brand_id": {"type": "string", "minLength": 1},
+        "route": {"enum": ["new-brand", "rebrand", "existing-approved-master"]},
+        "symbol_sha256": {"$ref": "#/$defs/hash"},
+        "wordmark_sha256": {"$ref": "#/$defs/hash"},
+        "approval_board_sha256": {"$ref": "#/$defs/hash"},
+        "approval_report_sha256": {"$ref": "#/$defs/hash"},
+        "master_locked_checkpoint_sha256": {"$ref": "#/$defs/hash"},
+        "checkpoint_chain_sha256": {"$ref": "#/$defs/hash"},
+        "checkpoint_session_id_sha256": {"$ref": "#/$defs/hash"},
+        "checkpoint_history_sha256": {"$ref": "#/$defs/hash"},
+        "routing_audit": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["status", "assurance", "verification_scope", "packaged_replay_proof", "source_kind", "data_classification", "audit_sha256", "checkpoint_sha256", "session_nonce_sha256", "limitations"],
+          "properties": {
+            "status": {"const": "valid"},
+            "assurance": {"enum": ["orchestrator-event-log-contract-validated", "self-report-contract-validated"]},
+            "verification_scope": {"const": "construction-time-only"},
+            "packaged_replay_proof": {"const": false},
+            "source_kind": {"enum": ["orchestrator-event-log", "self-report"]},
+            "data_classification": {"enum": ["public", "sanitized", "local-only"]},
+            "audit_sha256": {"$ref": "#/$defs/hash"},
+            "checkpoint_sha256": {"$ref": "#/$defs/hash"},
+            "session_nonce_sha256": {"$ref": "#/$defs/hash"},
+            "limitations": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}}
+          }
+        },
+        "displayed_at": {"type": "string", "format": "date-time"},
+        "approval_report": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["source", "rendered_at", "symbol_sha256", "wordmark_sha256", "palette_sha256", "approval_board_sha256", "displayed_at", "render_input_sha256", "renderer", "locale"],
+          "properties": {
+            "source": {"const": "exact-local-svg-render"},
+            "rendered_at": {"type": "string", "format": "date-time"},
+            "symbol_sha256": {"$ref": "#/$defs/hash"},
+            "wordmark_sha256": {"$ref": "#/$defs/hash"},
+            "palette_sha256": {"$ref": "#/$defs/hash"},
+            "approval_board_sha256": {"$ref": "#/$defs/hash"},
+            "displayed_at": {"type": "string", "format": "date-time"},
+            "render_input_sha256": {"$ref": "#/$defs/hash"},
+            "renderer": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["name", "implementation", "version", "implementation_sha256", "components_sha256", "trust_boundary"],
+              "properties": {
+                "name": {"type": "string", "minLength": 1},
+                "implementation": {"type": ["string", "null"]},
+                "version": {"type": "string"},
+                "implementation_sha256": {"$ref": "#/$defs/hash"},
+                "components_sha256": {"$ref": "#/$defs/hash"},
+                "trust_boundary": {"enum": ["hash-bound-executable", "hash-bound-python-modules-native-cairo-version-bound"]}
+              }
+            },
+            "locale": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["requested", "resolved"],
+              "properties": {
+                "requested": {"type": "string", "minLength": 2},
+                "resolved": {"enum": ["zh-CN", "en-US"]}
+              }
+            }
+          }
+        },
+        "primary_colors": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/color"}},
+        "confirmation": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["source", "confirmed_at"],
+          "properties": {
+            "source": {"enum": ["user-message", "structured-input"]},
+            "confirmed_at": {"type": "string", "format": "date-time"}
+          }
+        },
+        "confirmed_by_user": {"const": true}
+        ,"approval_assurance": {"const": "session-evidence-structurally-validated"}
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["skill", "version", "author"],
+      "properties": {
+        "skill": {"const": "logo-system-design"},
+        "version": {"const": "1.1.0"},
+        "author": {"const": "Shy"}
+      }
+    },
+    "credits": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["visible"],
+      "properties": {"visible": {"type": "boolean"}}
+    },
+    "toolchain": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["python", "platform", "machine", "zlib", "pillow", "reportlab", "pypdf", "jsonschema", "renderer", "font", "config_sha256", "profile_sha256", "locale_sha256", "locale_contract_sha256", "locale_registry_sha256", "compatibility_matrix_sha256", "builder_sha256", "svg_policy_sha256", "derivation_verifier_sha256", "package_verifier_sha256", "pdf_renderer"],
+      "properties": {
+        "python": {"type": "string", "minLength": 1},
+        "platform": {"type": "string", "minLength": 1},
+        "machine": {"type": "string", "minLength": 1},
+        "zlib": {"type": "string", "minLength": 1},
+        "pillow": {"type": "string", "minLength": 1},
+        "reportlab": {"type": "string", "minLength": 1},
+        "pypdf": {"type": "string", "minLength": 1},
+        "jsonschema": {"type": "string", "minLength": 1},
+        "renderer": {"$ref": "#/$defs/rendererSignature"},
+        "font": {"$ref": "#/$defs/fontSignature"},
+        "config_sha256": {"$ref": "#/$defs/hash"},
+        "profile_sha256": {"$ref": "#/$defs/hash"},
+        "locale_sha256": {"$ref": "#/$defs/hash"},
+        "locale_contract_sha256": {"$ref": "#/$defs/hash"},
+        "locale_registry_sha256": {"$ref": "#/$defs/hash"},
+        "compatibility_matrix_sha256": {"$ref": "#/$defs/hash"},
+        "builder_sha256": {"$ref": "#/$defs/hash"},
+        "svg_policy_sha256": {"$ref": "#/$defs/hash"},
+        "derivation_verifier_sha256": {"$ref": "#/$defs/hash"},
+        "package_verifier_sha256": {"$ref": "#/$defs/hash"},
+        "pdf_renderer": {"$ref": "#/$defs/executableSignature"}
+      }
+    },
+    "assets": {"type": "array", "items": {"$ref": "#/$defs/asset"}},
+    "zip_contract": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["manifest_member", "member_order", "timestamp", "self_hash_excluded", "zip_hash_excluded"],
+      "properties": {
+        "manifest_member": {"type": "string", "pattern": "^[^\\\\\\u0000]+$"},
+        "member_order": {"const": "posix-path-ascending"},
+        "timestamp": {"const": "1980-01-01T00:00:00Z"},
+        "self_hash_excluded": {"const": true},
+        "zip_hash_excluded": {"const": true}
+      }
+    }
+  },
+  "$defs": {
+    "hash": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "color": {"type": "string", "pattern": "^#[0-9A-F]{6}$"},
+    "positiveIntegers": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "integer", "minimum": 1}},
+    "direction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "strategy", "proposition", "metaphor", "construction_methods", "tradeoffs", "similarity_risk", "score", "prompt_sha256", "concept_board_sha256"],
+      "properties": {
+        "id": {"enum": ["A", "B", "C"]},
+        "strategy": {"type": "string", "minLength": 1},
+        "proposition": {"type": "string", "minLength": 1},
+        "metaphor": {"type": "string", "minLength": 1},
+        "construction_methods": {"type": "array", "minItems": 1, "maxItems": 2, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+        "tradeoffs": {"type": "string", "minLength": 1},
+        "similarity_risk": {"type": "string", "minLength": 1},
+        "score": {"type": "number", "minimum": 1, "maximum": 5},
+        "prompt_sha256": {"$ref": "#/$defs/hash"},
+        "concept_board_sha256": {"$ref": "#/$defs/hash"},
+        "source_directions": {"type": "array", "minItems": 2, "maxItems": 3, "uniqueItems": true, "items": {"$ref": "#/$defs/directionRef"}},
+        "derived_from": {"type": "string", "minLength": 1}
+      },
+      "dependentRequired": {
+        "source_directions": ["derived_from"],
+        "derived_from": ["source_directions"]
+      }
+    },
+    "directionRef": {
+      "type": "object", "additionalProperties": false,
+      "required": ["batch_id", "direction_id"],
+      "properties": {
+        "batch_id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,63}$"},
+        "direction_id": {"enum": ["A", "B", "C"]}
+      }
+    },
+    "decisionEvidence": {
+      "type": "object", "additionalProperties": false,
+      "required": ["source", "confirmed_at", "displayed_asset_hashes"],
+      "properties": {
+        "source": {"enum": ["user-message", "structured-input"]},
+        "confirmed_at": {"type": "string", "format": "date-time"},
+        "displayed_asset_hashes": {
+          "type": "object", "additionalProperties": false,
+          "required": ["concept_board"],
+          "properties": {"concept_board": {"$ref": "#/$defs/hash"}}
+        }
+      }
+    },
+    "directionDecision": {
+      "oneOf": [
+        {
+          "type": "object", "additionalProperties": false,
+          "required": ["action", "batch_id", "source_directions", "result_direction_id", "evidence"],
+          "properties": {
+            "action": {"const": "select"},
+            "batch_id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,63}$"},
+            "source_directions": {"type": "array", "minItems": 1, "maxItems": 1, "items": {"$ref": "#/$defs/directionRef"}},
+            "result_direction_id": {"enum": ["A", "B", "C"]},
+            "evidence": {"$ref": "#/$defs/decisionEvidence"}
+          }
+        },
+        {
+          "type": "object", "additionalProperties": false,
+          "required": ["action", "batch_id", "source_directions", "result_direction_id", "derived_from", "evidence"],
+          "properties": {
+            "action": {"const": "merge"},
+            "batch_id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,63}$"},
+            "source_directions": {"type": "array", "minItems": 2, "maxItems": 3, "uniqueItems": true, "items": {"$ref": "#/$defs/directionRef"}},
+            "result_direction_id": {"enum": ["A", "B", "C"]},
+            "derived_from": {"type": "string", "minLength": 1},
+            "evidence": {"$ref": "#/$defs/decisionEvidence"}
+          }
+        }
+      ]
+    },
+    "derivationRecord": {
+      "type": "object", "additionalProperties": false,
+      "required": ["source_directions", "result_direction", "derived_from", "source", "requested_at"],
+      "properties": {
+        "source_directions": {"type": "array", "minItems": 2, "maxItems": 3, "uniqueItems": true, "items": {"$ref": "#/$defs/directionRef"}},
+        "result_direction": {"$ref": "#/$defs/directionRef"},
+        "derived_from": {"type": "string", "minLength": 1},
+        "source": {"enum": ["user-message", "structured-input"]},
+        "requested_at": {"type": "string", "format": "date-time"}
+      }
+    },
+    "master": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256"],
+      "properties": {
+        "path": {"type": "string", "pattern": "^(?!/)(?![A-Za-z]:)(?!.*\\\\)(?!.*(?:^|/)\\.\\.(?:/|$))[^\\u0000]+$"},
+        "sha256": {"$ref": "#/$defs/hash"}
+      }
+    },
+    "asset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "role", "format", "sha256", "source_master_sha256", "include_in_zip", "derivation_recipe"],
+      "properties": {
+        "path": {
+          "type": "string",
+          "pattern": "^(?!/)(?![A-Za-z]:)(?!.*\\\\)(?!.*(?:^|/)\\.\\.(?:/|$))[^\\u0000]+$",
+          "not": {"enum": ["资产清单.json", "brand-asset-manifest.json", "品牌标识全套文件.zip", "complete-brand-assets.zip"]}
+        },
+        "role": {"type": "string", "minLength": 1},
+        "format": {"type": "string", "minLength": 1},
+        "width": {"type": ["integer", "null"], "minimum": 1, "maximum": 8192},
+        "height": {"type": ["integer", "null"], "minimum": 1, "maximum": 8192},
+        "mode": {"type": ["string", "null"]},
+        "transparent": {"type": ["boolean", "null"]},
+        "variant": {"type": ["string", "null"]},
+        "background": {"type": ["string", "null"]},
+        "layout": {"type": ["string", "null"]},
+        "size": {"type": ["integer", "null"], "minimum": 1},
+        "sha256": {"$ref": "#/$defs/hash"},
+        "source_master_sha256": {"$ref": "#/$defs/hash"},
+        "include_in_zip": {"type": "boolean"},
+        "derivation_recipe": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["schema_version", "algorithm", "inputs"],
+          "properties": {
+            "schema_version": {"const": 1},
+            "algorithm": {"type": "string", "pattern": "^[a-z0-9-]+-v1$"},
+            "inputs": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["role", "variant", "background", "layout", "size"],
+              "properties": {
+                "role": {"type": "string", "minLength": 1},
+                "variant": {"type": ["string", "null"]},
+                "background": {"type": ["string", "null"]},
+                "layout": {"type": ["string", "null"]},
+                "size": {"type": ["integer", "null"], "minimum": 1}
+              }
+            }
+          }
+        }
+      }
+    },
+    "rendererSignature": {
+      "type": "object", "additionalProperties": false,
+      "required": ["name", "implementation", "version", "implementation_sha256", "components_sha256", "trust_boundary"],
+      "properties": {
+        "name": {"type": "string", "minLength": 1},
+        "implementation": {"type": ["string", "null"]},
+        "version": {"type": "string"},
+        "implementation_sha256": {"$ref": "#/$defs/hash"},
+        "components_sha256": {"$ref": "#/$defs/hash"},
+        "trust_boundary": {"enum": ["hash-bound-executable", "hash-bound-python-modules-native-cairo-version-bound"]}
+      }
+    },
+    "executableSignature": {
+      "type": "object", "additionalProperties": false,
+      "required": ["file", "sha256", "version", "trust_boundary"],
+      "properties": {
+        "file": {"type": "string", "minLength": 1},
+        "sha256": {"$ref": "#/$defs/hash"},
+        "version": {"type": "string", "minLength": 1},
+        "trust_boundary": {"const": "hash-bound-executable"}
+      }
+    },
+    "fontSignature": {
+      "type": "object", "additionalProperties": false,
+      "required": ["file", "sha256", "glyph_smoke_sha256"],
+      "properties": {
+        "file": {"type": "string", "minLength": 1},
+        "sha256": {"$ref": "#/$defs/hash"},
+        "glyph_smoke_sha256": {"$ref": "#/$defs/hash"}
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Logo System Design by Shy"
+  short_description: "Interview, design, lock, and package a complete logo system"
+  default_prompt: "Create or systematize a complete brand identity: interview first, present three strategically distinct directions, let me approve the exact SVG master, then generate and verify the SVG, PNG, PDF, manifest, integration guide, and ZIP package without modifying product code."
+policy:
+  allow_implicit_invocation: true

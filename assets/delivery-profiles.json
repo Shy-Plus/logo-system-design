@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "aliases": {
+    "compact": "compact-v1",
+    "digital-product": "digital-product-v1",
+    "extended": "extended-v1"
+  },
+  "trusted_contract_hashes": {
+    "standard-v1": "16d84d0be2074a62d7fe97f04ee471f14bcb8789d1a1a96c9fa8606a04a71ca5",
+    "compact-v1": "6b8b52636707ae4b0aaa88beabb815082f74e11018e4d125de851ca44d24888d",
+    "digital-product-v1": "815fd9c37dd02ef04679f9283bfa218d8dafb703bec1293ed286f2bef48d80f0",
+    "extended-v1": "76ef89e5723d5b410dfb64cad2f3d1792a9b43a5ac5ea60ea0053c076376e2de"
+  },
+  "profiles": {
+    "standard-v1": {
+      "symbol_sizes": [16, 20, 24, 32, 48, 64, 96, 128, 256, 512, 1024],
+      "app_icon_sizes": [16, 24, 32, 48, 64, 128, 256, 512, 1024],
+      "lockup_sizes": [512, 1024, 2048],
+      "app_icon_shapes": ["rounded", "square", "circle"],
+      "favicon_sizes": [16, 32, 48, 64],
+      "atlas_sections": ["cover", "logo-family", "construction", "color", "layout", "app-icons", "typography", "usage", "delivery"],
+      "atlas_pages": 9,
+      "atlas_width": 1920,
+      "atlas_height": 1200
+    },
+    "compact-v1": {
+      "symbol_sizes": [24, 32, 48, 64, 128, 256, 512, 1024],
+      "app_icon_sizes": [32, 64, 128, 256, 512, 1024],
+      "lockup_sizes": [512, 1024],
+      "app_icon_shapes": ["rounded"],
+      "favicon_sizes": [16, 32, 48],
+      "atlas_sections": ["cover", "logo-family", "color", "layout", "usage"],
+      "atlas_pages": 5,
+      "atlas_width": 1920,
+      "atlas_height": 1200
+    },
+    "digital-product-v1": {
+      "symbol_sizes": [16, 20, 24, 32, 48, 64, 96, 128, 256, 512, 1024],
+      "app_icon_sizes": [16, 20, 24, 32, 48, 64, 96, 128, 256, 512, 1024],
+      "lockup_sizes": [512, 1024, 2048],
+      "app_icon_shapes": ["rounded", "square", "circle"],
+      "favicon_sizes": [16, 20, 24, 32, 48, 64, 96],
+      "atlas_sections": ["cover", "logo-family", "construction", "color", "app-icons", "usage", "delivery"],
+      "atlas_pages": 7,
+      "atlas_width": 1920,
+      "atlas_height": 1200
+    },
+    "extended-v1": {
+      "symbol_sizes": [16, 20, 24, 32, 48, 64, 96, 128, 256, 512, 1024, 2048],
+      "app_icon_sizes": [16, 24, 32, 48, 64, 96, 128, 256, 512, 1024, 2048],
+      "lockup_sizes": [256, 512, 1024, 2048, 4096],
+      "app_icon_shapes": ["rounded", "square", "circle"],
+      "favicon_sizes": [16, 20, 24, 32, 48, 64, 96, 128],
+      "atlas_sections": ["cover", "logo-family", "construction", "color", "layout", "app-icons", "typography", "usage", "delivery"],
+      "atlas_pages": 9,
+      "atlas_width": 1920,
+      "atlas_height": 1200
+    }
+  }
+}

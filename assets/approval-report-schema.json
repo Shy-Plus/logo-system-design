@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://logo-system-design.local/schemas/approval-report.schema.json",
+  "title": "Exact SVG Master Approval Report",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "status", "rendered_at", "displayed_at", "display_path", "config_path", "render_input_sha256", "symbol_sha256", "wordmark_sha256", "palette_sha256", "approval_board_sha256", "renderer", "locale", "source"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "status": {"const": "awaiting-user-master-lock"},
+    "rendered_at": {"type": "string", "format": "date-time"},
+    "displayed_at": {"oneOf": [{"type": "string", "format": "date-time"}, {"type": "null"}]},
+    "display_path": {"type": "string", "minLength": 1},
+    "config_path": {"type": "string", "minLength": 1},
+    "render_input_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "symbol_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "wordmark_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "palette_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "approval_board_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "renderer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "implementation", "version", "implementation_sha256", "components_sha256", "trust_boundary"],
+      "properties": {
+        "name": {"type": "string", "minLength": 1},
+        "implementation": {"type": ["string", "null"]},
+        "version": {"type": "string"},
+        "implementation_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "components_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "trust_boundary": {"enum": ["hash-bound-executable", "hash-bound-python-modules-native-cairo-version-bound"]}
+      }
+    },
+    "locale": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["requested", "resolved"],
+      "properties": {
+        "requested": {"type": "string", "minLength": 2},
+        "resolved": {"enum": ["zh-CN", "en-US"]}
+      }
+    },
+    "source": {"const": "exact-local-svg-render"}
+  }
+}

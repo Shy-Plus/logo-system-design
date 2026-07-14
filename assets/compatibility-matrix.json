@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "python": {
+    "minimum": "3.11",
+    "tested": ["3.12", "3.13"]
+  },
+  "python_packages": {
+    "Pillow": {"minimum": "10.0", "recommended_major": 12, "required": true},
+    "reportlab": {"minimum": "4.2", "recommended_major": 4, "required": true},
+    "pypdf": {"minimum": "5.0", "recommended_major": 6, "required": true},
+    "jsonschema": {"minimum": "4.20", "recommended_major": 4, "required": true},
+    "cairosvg": {"minimum": "2.7", "recommended_major": 2, "required": false}
+  },
+  "external_tools": {
+    "svg_renderer": {
+      "required": true,
+      "accepted": ["cairosvg", "rsvg-convert", "magick", "sips"],
+      "selection_precedence": ["cairosvg", "rsvg-convert", "magick", "sips"],
+      "resolver": "scripts/renderer_resolver.py"
+    },
+    "pdf_renderer": {
+      "required": true,
+      "accepted": ["pdftoppm"]
+    },
+    "pdf_inspector": {
+      "required": true,
+      "accepted": ["pdfinfo"]
+    },
+    "secure_package_snapshot": {
+      "required": true,
+      "accepted": ["posix-openat-no-follow"],
+      "required_os_primitives": ["dir_fd", "O_DIRECTORY", "O_NOFOLLOW"],
+      "purpose": "Final package verification uses a private stable copy and never reopens attacker-controlled source paths."
+    }
+  },
+  "platforms": {
+    "macOS": {
+      "minimum_os_version": "13",
+      "preferred_svg_renderer": "cairosvg",
+      "final_verification": "native-posix"
+    },
+    "Linux": {
+      "required_libc": "glibc",
+      "minimum_libc_version": "2.31",
+      "preferred_svg_renderer": "cairosvg",
+      "final_verification": "native-posix"
+    },
+    "Windows": {
+      "minimum_os_version": "10",
+      "preferred_svg_renderer": "cairosvg",
+      "final_verification": "requires-wsl-or-posix-runner",
+      "native_limitation": "The secure no-follow package snapshot has no native Windows adapter in standard-v1."
+    }
+  },
+  "reproducibility": "Exact byte identity is supported only when locked inputs and the recorded toolchain signature are identical."
+}

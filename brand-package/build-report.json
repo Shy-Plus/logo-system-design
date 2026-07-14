@@ -1,0 +1,457 @@
+{
+  "asset_count_before_manifest": 132,
+  "brand_id": "logo-system-design",
+  "combined_master_sha256": "f790ac144753337e252745f94d7364e807f6106125c3c14575258f525e7f41a2",
+  "credits": {
+    "visible": true
+  },
+  "design_record": {
+    "approval": {
+      "approval_board_sha256": "d6f9f8f923e1645ef5fc6097d928ce1161206e6b35d4a4f89ff907820c757c49",
+      "approved_at": "2026-07-14T03:49:41Z",
+      "source": "user-message",
+      "status": "approved"
+    },
+    "derivation_history": [],
+    "direction_decision": {
+      "action": "select",
+      "batch_id": "promo-directions-01",
+      "evidence": {
+        "confirmed_at": "2026-07-14T11:15:42+08:00",
+        "displayed_asset_hashes": {
+          "concept_board": "6f0d4b737d2a911e86073ec5b0d026b952f1ccc5a4144d2a0d3d5fb4aca6167c"
+        },
+        "source": "user-message"
+      },
+      "result_direction_id": "B",
+      "source_directions": [
+        {
+          "batch_id": "promo-directions-01",
+          "direction_id": "B"
+        }
+      ]
+    },
+    "directions": [
+      {
+        "concept_board_sha256": "6f0d4b737d2a911e86073ec5b0d026b952f1ccc5a4144d2a0d3d5fb4aca6167c",
+        "construction_methods": [
+          "modular four-stage system",
+          "verified-core negative space"
+        ],
+        "id": "A",
+        "metaphor": "A four-stage proof loop orbiting one confirmed core.",
+        "prompt_sha256": "abc6eeb6516b634cbcd06558cde9310bc5f0b80b8cdf90c3c4704cae177909b7",
+        "proposition": "Every ambiguous brief can become a traceable, verified brand system.",
+        "score": 4.5,
+        "similarity_risk": "Rounded loops are common in software; distinctiveness depends on the asymmetric four-stage rhythm, verified core and non-infinity construction.",
+        "strategy": "Make auditability itself the brand: a visible modular proof loop differentiates the Skill from one-shot logo generators.",
+        "tradeoffs": "The strongest engineering and verification story, but it is more systematic than expressive and needs careful simplification at favicon size."
+      },
+      {
+        "concept_board_sha256": "6f0d4b737d2a911e86073ec5b0d026b952f1ccc5a4144d2a0d3d5fb4aca6167c",
+        "construction_methods": [
+          "geometric LS monogram",
+          "angular toolpath fold"
+        ],
+        "id": "B",
+        "metaphor": "An LS toolpath being cut and folded into a finished glyph.",
+        "prompt_sha256": "abc6eeb6516b634cbcd06558cde9310bc5f0b80b8cdf90c3c4704cae177909b7",
+        "proposition": "Forge raw intent into an ownable identity system.",
+        "score": 4.4,
+        "similarity_risk": "Angular S monograms are crowded; the L spine, forging sequence and asymmetric terminal must remain unmistakable.",
+        "strategy": "Lead with creative transformation: turn the Skill name into a forged geometric glyph that dramatizes raw intent becoming resolved form.",
+        "tradeoffs": "The most expressive and launch-ready direction, but the monogram needs rigorous optical refinement to avoid reading as a generic S or code-tool badge."
+      },
+      {
+        "concept_board_sha256": "6f0d4b737d2a911e86073ec5b0d026b952f1ccc5a4144d2a0d3d5fb4aca6167c",
+        "construction_methods": [
+          "dual-frame negative space",
+          "shared editorial aperture"
+        ],
+        "id": "C",
+        "metaphor": "Two offset framing systems aligning around one human choice point.",
+        "prompt_sha256": "abc6eeb6516b634cbcd06558cde9310bc5f0b80b8cdf90c3c4704cae177909b7",
+        "proposition": "Human judgment scales through one visible creative system.",
+        "score": 4.3,
+        "similarity_risk": "Brackets are common in developer brands; the paired frames, central choice point and editorial asymmetry must distinguish it from generic code icons.",
+        "strategy": "Own human creative control at machine scale: present the Skill as a shared platform where explicit human judgment shapes every automated expansion.",
+        "tradeoffs": "The warmest and most open-source-friendly direction, but its collaborative metaphor is less immediately tied to verification than the proof-loop concept."
+      }
+    ],
+    "lock": {
+      "combined_sha256": "a523e06d8dd9cfcfa7d5ada379007077284f9990c4c76187d62560b7655d7e0c",
+      "palette_sha256": "0307603a58cc1cdfd9d35673f017d69cf31a6ef00dcc1f718390b1df1d6df668",
+      "symbol_sha256": "325fc4d46d646df66a13268311cff0bec1ebfffd85530c979eb57d8d457c368f",
+      "wordmark_sha256": "99612fe37ce9d13c732974670e4f01983a91f01a7bef451f987f8ffb5685a4eb"
+    },
+    "route": "new-brand",
+    "selected_direction_id": "B",
+    "strategy_summary": "Express the complete loop from ambiguous intent to a verified brand package through a forged LS toolpath, while preserving explicit human direction and master-lock gates."
+  },
+  "deterministic_timestamp": "1980-01-01T00:00:00Z",
+  "display_name": "logo-system-design",
+  "locale": {
+    "contract_id": "en-US-v1",
+    "contract_sha256": "2b49f471bf71296cd6639f78fe6b49d259f8eb44a81c25b0ed318212a1f702ac",
+    "fallback_used": false,
+    "pack_sha256": "2b326ddcc19eda5be475003f6b2d1dbd781f03e067374176ede2cb1b56841970",
+    "requested": "en-US",
+    "resolved": "en-US",
+    "resolved_contract": {
+      "approval_board": {
+        "explanation": "Rendered locally from the production SVG files; this is not an image-generation interpretation.",
+        "palette": "LOCKED PRIMARY PALETTE",
+        "symbol": "SYMBOL.SVG",
+        "symbol_hash_label": "symbol",
+        "title": "EXACT SVG MASTER APPROVAL",
+        "wordmark": "WORDMARK.SVG",
+        "wordmark_hash_label": "wordmark"
+      },
+      "asset_tokens": {
+        "favicon": "favicon",
+        "master_suffix": "production-master",
+        "social_avatar": "social-avatar",
+        "tray_template": "tray-monochrome-template"
+      },
+      "contract_id": "en-US-v1",
+      "default_positioning": "A brand identity system shaped by strategy, explicit approval, and deterministic production.",
+      "defaults": {
+        "font_family": "User-provided wordmark SVG",
+        "font_license": "Unknown; confirm before commercial use"
+      },
+      "file_names": {
+        "app": "app-icons",
+        "approval_board": "{{brand_name}}-master-approval-board.png",
+        "approval_evidence": "approval-evidence",
+        "approval_report": "{{brand_name}}-master-approval-report.json",
+        "atlas": "guideline-atlas",
+        "black": "black",
+        "checkpoint_proof": "{{brand_name}}-session-checkpoint-proof.json",
+        "color": "color",
+        "contact": "{{brand_name}}-brand-atlas-overview.png",
+        "guide": "{{brand_name}}-brand-integration-guide.md",
+        "horizontal": "horizontal-lockup",
+        "manifest": "brand-asset-manifest.json",
+        "master": "master-svg",
+        "pdf": "{{brand_name}}-brand-guidelines.pdf",
+        "png": "png-assets",
+        "report": "build-report.json",
+        "social": "social-media",
+        "symbol": "symbol",
+        "system": "system-icons",
+        "system_title": "brand-identity-system",
+        "vector": "vector-variants",
+        "vertical": "vertical-lockup",
+        "white": "white",
+        "wordmark": "wordmark",
+        "zip": "{{brand_name}}-brand-identity-package.zip"
+      },
+      "footer_credit": "Logo System Design by Shy",
+      "integration_guide_template": "# {{brand_name}} brand asset integration guide\n\n> Profile: {{profile}} · Locale: {{locale}}\n\n## Scope\n\nThis guide maps product scenarios to approved assets. It does not modify product code, existing icons, application names, or UI.\n\n## Recommended mapping\n\n| Scenario | Asset | Notes |\n|---|---|---|\n| App icon | {{app_icon_1024}} | Convert to ICNS/ICO during platform packaging; preserve the safe area |\n| macOS tray | {{tray_icon}} | Use the monochrome template, not the color app icon |\n| Website favicon | {{favicon_32}} | Available sizes: {{favicon_sizes}} px |\n| Web/app header | {{horizontal_lockup}} | Use the dark-word version on light backgrounds and white on dark backgrounds |\n| Launch/brand page | {{vertical_lockup}} | Preserve the minimum clear space |\n| Social avatar | {{social_avatar}} | Preview circular crops and avoid adding another border |\n| Print and large sizes | {{vector_master}} | Prefer SVG; never enlarge a small PNG |\n\n## Palette\n\n{{palette_notes}}\n\n## Typography and licensing\n\n{{font_notes}}\n\n## Do not\n\n- Do not stretch, skew, outline, or recolor;\n- Do not crop away part of a lockup;\n- Do not place the color mark on low-contrast or complex imagery;\n- Do not extract a logo from a concept board;\n- Do not bypass the product's own icon build and signing workflow.\n\n{{visible_credits}}\n",
+      "integration_labels": {
+        "app": "App",
+        "brand_page": "Brand page",
+        "favicon": "Favicon",
+        "header": "Header",
+        "horizontal_lockup": "horizontal lockup",
+        "monochrome_template": "monochrome template",
+        "print": "Print",
+        "rounded_icon": "rounded icon",
+        "svg_master": "SVG master",
+        "tray": "Tray",
+        "vertical_lockup": "vertical lockup"
+      },
+      "labels": {
+        "dark_color": "Dark",
+        "horizontal": "Horizontal lockup",
+        "ink_color": "Ink",
+        "integration": "Recommended integration",
+        "license_record": "License record",
+        "light_color": "Light",
+        "minimum_size": "Minimum size",
+        "package": "Brand package",
+        "primary_color": "Primary",
+        "symbol": "Symbol",
+        "typography_source": "Typography / wordmark source",
+        "wordmark": "Wordmark"
+      },
+      "locale": "en-US",
+      "package_root_suffix": "brand-identity-system",
+      "page_subtitles": [
+        "From locked masters to complete application assets",
+        "Locked symbol and wordmark SVG masters define one source-of-truth set",
+        "Grids explain relationships but never replace optical judgment",
+        "Color serves the brand promise rather than substituting for strategy",
+        "Horizontal, vertical, light, dark and monochrome variants",
+        "Dedicated exports for apps, tray, favicon and social avatars",
+        "Record licensing; the outlined wordmark SVG is the production source",
+        "Protect proportion, color, clear space and master lineage",
+        "Explicit file mappings without modifying product code"
+      ],
+      "page_titles": [
+        "Brand Identity System",
+        "Locked Masters",
+        "Construction, Clear Space & Minimum Size",
+        "Color & Monochrome",
+        "Lockups & Backgrounds",
+        "Applications & Small Sizes",
+        "Wordmark, Typography & Voice",
+        "Correct & Incorrect Use",
+        "Delivery Structure & Integration"
+      ],
+      "pdf": {
+        "subject": "Production-ready brand identity guidelines",
+        "title_suffix": "Brand Identity System"
+      },
+      "shape_names": {
+        "circle": "circle",
+        "rounded": "rounded",
+        "square": "square"
+      },
+      "svg_titles": {
+        "horizontal": "horizontal lockup",
+        "symbol": "symbol",
+        "vertical": "vertical lockup",
+        "wordmark": "wordmark"
+      },
+      "system_name": "Brand Identity System",
+      "usage_rules": [
+        [
+          "check",
+          "Use production SVG/PNG assets, never screenshots from concept boards"
+        ],
+        [
+          "check",
+          "Choose the correct version for light or dark backgrounds"
+        ],
+        [
+          "check",
+          "Use the dedicated symbol export at small sizes"
+        ],
+        [
+          "cross",
+          "Do not stretch, skew, outline, or recolor the mark"
+        ],
+        [
+          "cross",
+          "Do not alter symbol-to-wordmark proportions"
+        ],
+        [
+          "cross",
+          "Do not bypass font, licensing, or trademark risk records"
+        ]
+      ],
+      "variant_names": {
+        "dark-background": "dark-background",
+        "light-background": "light-background",
+        "transparent-dark": "transparent-dark",
+        "transparent-light": "transparent-light"
+      }
+    }
+  },
+  "master_lock_attestation": {
+    "approval_assurance": "session-evidence-structurally-validated",
+    "approval_board_sha256": "d6f9f8f923e1645ef5fc6097d928ce1161206e6b35d4a4f89ff907820c757c49",
+    "approval_report": {
+      "approval_board_sha256": "d6f9f8f923e1645ef5fc6097d928ce1161206e6b35d4a4f89ff907820c757c49",
+      "displayed_at": "2026-07-14T03:47:02.470167+00:00",
+      "locale": {
+        "requested": "en-US",
+        "resolved": "en-US"
+      },
+      "palette_sha256": "a2e058a03bb3aee898a173eef607d77d423208d9565c1939bec9f9d533c53773",
+      "render_input_sha256": "2fac07db618ad2bd4c6a6dbd262cb9d03b7b3fc663f2db7cc2a22f81e631c3c2",
+      "rendered_at": "2026-07-14T03:46:36.876783+00:00",
+      "renderer": {
+        "components_sha256": "edfd78ee83f22e33b89066ef6435a0352ed3303fd2026244340187de95696f7b",
+        "implementation": "sips",
+        "implementation_sha256": "e893abb712ee4799b10f4756943d9310229ddbaebea752ca9cd39a58240edcdf",
+        "name": "sips",
+        "trust_boundary": "hash-bound-executable",
+        "version": "sips-316"
+      },
+      "source": "exact-local-svg-render",
+      "symbol_sha256": "325fc4d46d646df66a13268311cff0bec1ebfffd85530c979eb57d8d457c368f",
+      "wordmark_sha256": "99612fe37ce9d13c732974670e4f01983a91f01a7bef451f987f8ffb5685a4eb"
+    },
+    "approval_report_sha256": "f5c107f1e182c6b6bd488f06073743d74b0777a7bdf07026a620661a645b2e42",
+    "attestation_sha256": "9e823699771a49a54045d4e8e2be07e275b72d1abab4b62d7bb987bd4ee6bfe6",
+    "brand_id": "logo-system-design",
+    "checkpoint_chain_sha256": "1baafd0026495d2be4000ddccf06ebd5a476928034a83a4e58b6cec5aa7b8bf7",
+    "checkpoint_history_sha256": "03657b3eae1ac2ca5d591ce180dc708569b866f345cf20a05c7cb21847f2b184",
+    "checkpoint_session_id_sha256": "47b3938183c3ff64ce79811d541d5da6d64a5d947254d2f7fee6c7852b6c7152",
+    "confirmation": {
+      "confirmed_at": "2026-07-14T03:49:41Z",
+      "source": "user-message"
+    },
+    "confirmed_by_user": true,
+    "displayed_at": "2026-07-14T03:47:02.470167+00:00",
+    "master_locked_checkpoint_sha256": "38d937d3960e3ac8450574375fead1d1e47cc48ea065ed7c400cbc351624d946",
+    "primary_colors": [
+      "#6E4CFF",
+      "#FF6B35"
+    ],
+    "route": "new-brand",
+    "routing_audit": {
+      "assurance": "self-report-contract-validated",
+      "audit_sha256": "dde02032884873a70f0685f40e9ec84d2e3ae4bd18db187973cf0e377ba967ef",
+      "checkpoint_sha256": "38d937d3960e3ac8450574375fead1d1e47cc48ea065ed7c400cbc351624d946",
+      "data_classification": "public",
+      "limitations": [
+        "This validator checks the supplied orchestrator event log or self-report and its internal counters. It does not independently observe the network and cannot prove the absence of activity omitted by the producer."
+      ],
+      "packaged_replay_proof": false,
+      "session_nonce_sha256": "acefde8fdc58fb1ee9422740acf2f8f5188e871d679dbdcffdb4ecb104147f30",
+      "source_kind": "self-report",
+      "status": "valid",
+      "verification_scope": "construction-time-only"
+    },
+    "schema_version": 1,
+    "session_scope": {
+      "session_id_sha256": "47b3938183c3ff64ce79811d541d5da6d64a5d947254d2f7fee6c7852b6c7152",
+      "shared_project_state_allowed": false,
+      "storage": "conversation-context"
+    },
+    "symbol_sha256": "325fc4d46d646df66a13268311cff0bec1ebfffd85530c979eb57d8d457c368f",
+    "wordmark_sha256": "99612fe37ce9d13c732974670e4f01983a91f01a7bef451f987f8ffb5685a4eb"
+  },
+  "production_policy": {
+    "color_authority": "masters-authoritative",
+    "declared_primary_verified": true,
+    "master_paints": {
+      "symbol": [
+        "#665A9F",
+        "#A99BEA",
+        "#FF6B35"
+      ],
+      "wordmark": [
+        "#6E4CFF",
+        "#FF6B35"
+      ]
+    },
+    "policy_version": "outline-only/masters-authoritative-v1",
+    "primary_role_authority": "user-approved-master-lock-attestation",
+    "svg_text_policy": "outline-only"
+  },
+  "profile": {
+    "contract_sha256": "16d84d0be2074a62d7fe97f04ee471f14bcb8789d1a1a96c9fa8606a04a71ca5",
+    "id": "standard-v1",
+    "requested": "standard-v1",
+    "resolved": {
+      "app_icon_shapes": [
+        "rounded",
+        "square",
+        "circle"
+      ],
+      "app_icon_sizes": [
+        16,
+        24,
+        32,
+        48,
+        64,
+        128,
+        256,
+        512,
+        1024
+      ],
+      "atlas_height": 1200,
+      "atlas_pages": 9,
+      "atlas_sections": [
+        "cover",
+        "logo-family",
+        "construction",
+        "color",
+        "layout",
+        "app-icons",
+        "typography",
+        "usage",
+        "delivery"
+      ],
+      "atlas_width": 1920,
+      "favicon_sizes": [
+        16,
+        32,
+        48,
+        64
+      ],
+      "lockup_sizes": [
+        512,
+        1024,
+        2048
+      ],
+      "symbol_sizes": [
+        16,
+        20,
+        24,
+        32,
+        48,
+        64,
+        96,
+        128,
+        256,
+        512,
+        1024
+      ]
+    }
+  },
+  "provenance": {
+    "author": "Shy",
+    "skill": "logo-system-design",
+    "version": "1.1.0"
+  },
+  "renderer": "sips",
+  "reproducibility": {
+    "byte_determinism_scope": "same locked inputs and identical toolchain signature",
+    "cross_toolchain_claim": "semantic and visual equivalence only; byte identity must be re-established"
+  },
+  "schema_version": 2,
+  "script_scope": {
+    "project_state_used": false,
+    "session_checkpoint_read": true,
+    "undeclared_writes": false
+  },
+  "source_masters": {
+    "symbol_sha256": "325fc4d46d646df66a13268311cff0bec1ebfffd85530c979eb57d8d457c368f",
+    "wordmark_sha256": "99612fe37ce9d13c732974670e4f01983a91f01a7bef451f987f8ffb5685a4eb"
+  },
+  "status": "built-awaiting-independent-verification",
+  "toolchain": {
+    "builder_sha256": "820fa98c043cefb39525ce12d631dc8016bf68c99306858849d0ffc3bf2240f9",
+    "compatibility_matrix_sha256": "6504187c782c29db405c1ba3822c3296a3a358ed662a7de816a8139a6305e91c",
+    "config_sha256": "a034e3ad7b428e74589766d4da8e30c05962c3a74dd5292ec2ddbddd14159164",
+    "derivation_verifier_sha256": "df0acf3d1ae56bb0c14bf5b8d843a8f037c9d73ab08cd66a934a547f624b5803",
+    "font": {
+      "file": "NotoSans-Regular.ttf",
+      "glyph_smoke_sha256": "71c7eb5dc1f2166cffc40b63948b7ebd037bcdaf57c3dfbfcfbba454b794c76d",
+      "sha256": "2ddeaed07f6483f7831b23faa32cf85a04c3406eb4bb2925530894805a05d4fb"
+    },
+    "jsonschema": "4.26.0",
+    "locale_contract_sha256": "2b49f471bf71296cd6639f78fe6b49d259f8eb44a81c25b0ed318212a1f702ac",
+    "locale_registry_sha256": "fe6085037eb29e7d35847d72b65f3095e23f2c0577e91ece3c587fba5bdc7c2c",
+    "locale_sha256": "2b326ddcc19eda5be475003f6b2d1dbd781f03e067374176ede2cb1b56841970",
+    "machine": "arm64",
+    "package_verifier_sha256": "2527ee165c2b2ff8ff47b26a7975a143b4176365f588f50259df97933a900fde",
+    "pdf_renderer": {
+      "file": "pdftoppm",
+      "sha256": "23cfa13bea9fb2501744b62b738f91732588157a0569dd15fc4cc4aa93055ba0",
+      "trust_boundary": "hash-bound-executable",
+      "version": "pdftoppm version 26.04.0"
+    },
+    "pillow": "12.3.0",
+    "platform": "macOS-26.2-arm64-arm-64bit",
+    "profile_sha256": "16d84d0be2074a62d7fe97f04ee471f14bcb8789d1a1a96c9fa8606a04a71ca5",
+    "pypdf": "6.14.2",
+    "python": "3.12.13",
+    "renderer": {
+      "components_sha256": "edfd78ee83f22e33b89066ef6435a0352ed3303fd2026244340187de95696f7b",
+      "implementation": "sips",
+      "implementation_sha256": "e893abb712ee4799b10f4756943d9310229ddbaebea752ca9cd39a58240edcdf",
+      "name": "sips",
+      "trust_boundary": "hash-bound-executable",
+      "version": "sips-316"
+    },
+    "reportlab": "4.5.1",
+    "svg_policy_sha256": "236056f269e90b6c6a0e06a2dc567d52ea6338659d2be2192397608e53e2f920",
+    "zlib": "1.2.12"
+  }
+}

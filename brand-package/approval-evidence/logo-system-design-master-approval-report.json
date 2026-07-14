@@ -1,0 +1,24 @@
+{
+  "approval_board_sha256": "d6f9f8f923e1645ef5fc6097d928ce1161206e6b35d4a4f89ff907820c757c49",
+  "displayed_at": "2026-07-14T03:47:02.470167+00:00",
+  "locale": {
+    "requested": "en-US",
+    "resolved": "en-US"
+  },
+  "palette_sha256": "a2e058a03bb3aee898a173eef607d77d423208d9565c1939bec9f9d533c53773",
+  "render_input_sha256": "2fac07db618ad2bd4c6a6dbd262cb9d03b7b3fc663f2db7cc2a22f81e631c3c2",
+  "rendered_at": "2026-07-14T03:46:36.876783+00:00",
+  "renderer": {
+    "components_sha256": "edfd78ee83f22e33b89066ef6435a0352ed3303fd2026244340187de95696f7b",
+    "implementation": "sips",
+    "implementation_sha256": "e893abb712ee4799b10f4756943d9310229ddbaebea752ca9cd39a58240edcdf",
+    "name": "sips",
+    "trust_boundary": "hash-bound-executable",
+    "version": "sips-316"
+  },
+  "schema_version": 1,
+  "source": "exact-local-svg-render",
+  "source_report_sha256": "f5c107f1e182c6b6bd488f06073743d74b0777a7bdf07026a620661a645b2e42",
+  "symbol_sha256": "325fc4d46d646df66a13268311cff0bec1ebfffd85530c979eb57d8d457c368f",
+  "wordmark_sha256": "99612fe37ce9d13c732974670e4f01983a91f01a7bef451f987f8ffb5685a4eb"
+}
